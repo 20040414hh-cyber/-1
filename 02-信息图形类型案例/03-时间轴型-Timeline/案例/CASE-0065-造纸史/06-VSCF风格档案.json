@@ -1,0 +1,377 @@
+{
+  "schema_version": "3.0",
+  "task": "create_profile",
+  "style_profile": {
+    "style_id": "VSCF_IIG_0065",
+    "style_version": "1.0",
+    "parent_style_id": null,
+    "parent_version": null,
+    "reference_status": "single_image_hypothesis",
+    "references": [
+      {
+        "reference_id": "REF-1",
+        "url": "https://iibawards-prod.s3.amazonaws.com/projects/images/000/000/046/large.jpg?1413040262",
+        "publication_url": "https://www.informationisbeautifulawards.com/showcase/46-infographic-papermaking-history",
+        "inspection_status": "inspected",
+        "summary": "分色轴测岛、弯折的路线、年代题注；设备造型提供时代差异。"
+      }
+    ],
+    "style_definition": "纸模型式技术史",
+    "dimensions": {
+      "style_identity": {
+        "status": "observed",
+        "rules": [
+          {
+            "id": "R1",
+            "observation": "纸模型式技术史",
+            "instruction": "保留抽象视觉关系：纸模型式技术史；不保留原题材元素。",
+            "scope": "style_identity",
+            "stability": "core",
+            "control": "LOCKED",
+            "confidence": "medium",
+            "priority": "medium",
+            "validation": "pending",
+            "evidence_refs": [
+              "REF-1"
+            ],
+            "condition": null,
+            "adaptation": null
+          }
+        ]
+      },
+      "color": {
+        "status": "observed",
+        "rules": [
+          {
+            "id": "R2",
+            "observation": "白底加阶段杂色",
+            "instruction": "保留抽象视觉关系：白底加阶段杂色；不保留原题材元素。",
+            "scope": "color",
+            "stability": "core",
+            "control": "LOCKED",
+            "confidence": "medium",
+            "priority": "medium",
+            "validation": "pending",
+            "evidence_refs": [
+              "REF-1"
+            ],
+            "condition": null,
+            "adaptation": null
+          }
+        ]
+      },
+      "lighting": {
+        "status": "observed",
+        "rules": [
+          {
+            "id": "R3",
+            "observation": "模型浅阴影",
+            "instruction": "保留抽象视觉关系：模型浅阴影；不保留原题材元素。",
+            "scope": "lighting",
+            "stability": "core",
+            "control": "LOCKED",
+            "confidence": "medium",
+            "priority": "medium",
+            "validation": "pending",
+            "evidence_refs": [
+              "REF-1"
+            ],
+            "condition": null,
+            "adaptation": null
+          }
+        ]
+      },
+      "composition": {
+        "status": "observed",
+        "rules": [
+          {
+            "id": "R4",
+            "observation": "折返带串轴测岛",
+            "instruction": "锁定折返顺序、独立轴测岛和阶段色；保留日期标签，换场景不搬用造纸装置。",
+            "scope": "composition",
+            "stability": "core",
+            "control": "LOCKED",
+            "confidence": "medium",
+            "priority": "high",
+            "validation": "pending",
+            "evidence_refs": [
+              "REF-1"
+            ],
+            "condition": null,
+            "adaptation": null
+          }
+        ]
+      },
+      "scale": {
+        "status": "observed",
+        "rules": [
+          {
+            "id": "R5",
+            "observation": "模块同级、末端大场景",
+            "instruction": "只保证历史顺序，图上长度与相互间隔不当作等比例时距。 新素材须再校正尺度。",
+            "scope": "scale",
+            "stability": "core",
+            "control": "LOCKED",
+            "confidence": "medium",
+            "priority": "high",
+            "validation": "pending",
+            "evidence_refs": [
+              "REF-1"
+            ],
+            "condition": null,
+            "adaptation": null
+          }
+        ]
+      },
+      "shape_and_markmaking": {
+        "status": "observed",
+        "rules": [
+          {
+            "id": "R6",
+            "observation": "折面立体与低多边形",
+            "instruction": "分色轴测岛、弯折的路线、年代题注；设备造型提供时代差异。",
+            "scope": "shape_and_markmaking",
+            "stability": "core",
+            "control": "LOCKED",
+            "confidence": "medium",
+            "priority": "medium",
+            "validation": "pending",
+            "evidence_refs": [
+              "REF-1"
+            ],
+            "condition": null,
+            "adaptation": null
+          }
+        ]
+      },
+      "edges": {
+        "status": "observed",
+        "rules": [
+          {
+            "id": "R7",
+            "observation": "模型切边清晰",
+            "instruction": "保留抽象视觉关系：模型切边清晰；不保留原题材元素。",
+            "scope": "edges",
+            "stability": "core",
+            "control": "LOCKED",
+            "confidence": "medium",
+            "priority": "medium",
+            "validation": "pending",
+            "evidence_refs": [
+              "REF-1"
+            ],
+            "condition": null,
+            "adaptation": null
+          }
+        ]
+      },
+      "finish": {
+        "status": "observed",
+        "rules": [
+          {
+            "id": "R8",
+            "observation": "模拟纸模型渲染",
+            "instruction": "保留抽象视觉关系：模拟纸模型渲染；不保留原题材元素。",
+            "scope": "finish",
+            "stability": "instance",
+            "control": "ADAPTIVE",
+            "confidence": "medium",
+            "priority": "medium",
+            "validation": "pending",
+            "evidence_refs": [
+              "REF-1"
+            ],
+            "condition": null,
+            "adaptation": {
+              "trigger": "变更题材、载体或发布尺寸",
+              "preserve": "数据可读性与主次层级",
+              "allowed_changes": "改动媒介观感或细节完成度",
+              "fallback": "用净底并注明差异",
+              "guardrails": [
+                "R4",
+                "R5"
+              ]
+            }
+          }
+        ]
+      },
+      "information_density": {
+        "status": "observed",
+        "rules": [
+          {
+            "id": "R9",
+            "observation": "文字围绕离岛",
+            "instruction": "换主题仍保留疏密职责：文字围绕离岛",
+            "scope": "information_density",
+            "stability": "core",
+            "control": "LOCKED",
+            "confidence": "medium",
+            "priority": "medium",
+            "validation": "pending",
+            "evidence_refs": [
+              "REF-1"
+            ],
+            "condition": null,
+            "adaptation": null
+          }
+        ]
+      },
+      "material_and_texture": {
+        "status": "observed",
+        "rules": [
+          {
+            "id": "R10",
+            "observation": "纸感是视觉模拟",
+            "instruction": "保留抽象视觉关系：纸感是视觉模拟；不保留原题材元素。",
+            "scope": "material_and_texture",
+            "stability": "instance",
+            "control": "ADAPTIVE",
+            "confidence": "medium",
+            "priority": "medium",
+            "validation": "pending",
+            "evidence_refs": [
+              "REF-1"
+            ],
+            "condition": null,
+            "adaptation": {
+              "trigger": "变更题材、载体或发布尺寸",
+              "preserve": "数据可读性与主次层级",
+              "allowed_changes": "改动媒介观感或细节完成度",
+              "fallback": "用净底并注明差异",
+              "guardrails": [
+                "R4",
+                "R5"
+              ]
+            }
+          }
+        ]
+      },
+      "subject_form_grammar": {
+        "status": "observed",
+        "rules": [
+          {
+            "id": "R11",
+            "observation": "技术与装置变为小场景",
+            "instruction": "保留抽象视觉关系：技术与装置变为小场景；不保留原题材元素。",
+            "scope": "subject_form_grammar",
+            "stability": "core",
+            "control": "LOCKED",
+            "confidence": "medium",
+            "priority": "medium",
+            "validation": "pending",
+            "evidence_refs": [
+              "REF-1"
+            ],
+            "condition": null,
+            "adaptation": null
+          }
+        ]
+      },
+      "visual_anchors": {
+        "status": "observed",
+        "rules": [
+          {
+            "id": "R12",
+            "observation": "末端绿色场景",
+            "instruction": "将主焦点重分配给目标主题的对应信息：末端绿色场景",
+            "scope": "visual_anchors",
+            "stability": "core",
+            "control": "LOCKED",
+            "confidence": "medium",
+            "priority": "medium",
+            "validation": "pending",
+            "evidence_refs": [
+              "REF-1"
+            ],
+            "condition": null,
+            "adaptation": null
+          }
+        ]
+      },
+      "tension": {
+        "status": "observed",
+        "rules": [
+          {
+            "id": "R13",
+            "observation": "正交岛对弯曲路线",
+            "instruction": "保留抽象视觉关系：正交岛对弯曲路线；不保留原题材元素。",
+            "scope": "tension",
+            "stability": "core",
+            "control": "LOCKED",
+            "confidence": "medium",
+            "priority": "medium",
+            "validation": "pending",
+            "evidence_refs": [
+              "REF-1"
+            ],
+            "condition": null,
+            "adaptation": null
+          }
+        ]
+      }
+    },
+    "print_characteristics": {
+      "status": "uncertain",
+      "substrate": null,
+      "ink_behavior": null,
+      "halftone_and_grain": null,
+      "registration_and_edges": null,
+      "aging": null,
+      "special_finishes": null,
+      "process_inference": "仅图面观感：纸感是视觉模拟",
+      "rules": []
+    },
+    "color_strategy": {
+      "type": "relational",
+      "fixed_colors": [],
+      "relational_constraints": [
+        "白底加阶段杂色",
+        "分色轴测岛、弯折的路线、年代题注；设备造型提供时代差异。"
+      ],
+      "adaptive_range": "允许换色相，类别语义和数值顺序应重新核对。",
+      "measurement_basis": "not_measured"
+    },
+    "control_policy": {
+      "locked_rule_ids": [
+        "R1",
+        "R2",
+        "R3",
+        "R4",
+        "R5",
+        "R6",
+        "R7",
+        "R9",
+        "R11",
+        "R12",
+        "R13"
+      ],
+      "adaptive_rule_ids": [
+        "R8",
+        "R10"
+      ]
+    },
+    "adaptation_rules": [],
+    "uncertainties": [
+      "Lucas De Boeck 为 CEPI 出版项目制作；单项技术史日期未逐一复查。",
+      "单图假设，无跨主题结果"
+    ],
+    "validation_records": [],
+    "change_log": [],
+    "schema_migration": null
+  },
+  "generation_config": null,
+  "validation_report": {
+    "structure_checks": [
+      "十三维字段、唯一规则 ID、来源和控制层引用"
+    ],
+    "prompt_consistency": "pending",
+    "locked_compliance": "not_assessed",
+    "theme_recognizability": "not_assessed",
+    "old_theme_residue": "not_assessed",
+    "visual_reproduction": "pending",
+    "reuse_tests": "pending",
+    "unresolved_issues": [
+      "Lucas De Boeck 为 CEPI 出版项目制作；单项技术史日期未逐一复查。"
+    ]
+  }
+}
