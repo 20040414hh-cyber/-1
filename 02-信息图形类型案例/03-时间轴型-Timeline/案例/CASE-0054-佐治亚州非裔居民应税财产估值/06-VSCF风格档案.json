@@ -1,0 +1,360 @@
+{
+  "schema_version": "3.0",
+  "task": "create_profile",
+  "style_profile": {
+    "style_id": "VSCF_IIG_0054",
+    "style_version": "1.0",
+    "parent_style_id": null,
+    "parent_version": null,
+    "reference_status": "single_image_hypothesis",
+    "references": [
+      {
+        "reference_id": "REF-1",
+        "url": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/33800/33884v.jpg",
+        "publication_url": "https://www.loc.gov/item/2013650442/",
+        "inspection_status": "inspected",
+        "summary": "年份沿圈层向外递进，美元标签落在中心及楔形开口附近。"
+      }
+    ],
+    "style_definition": "历史手绘统计展板",
+    "dimensions": {
+      "style_identity": {
+        "status": "observed",
+        "rules": [
+          {
+            "id": "R1",
+            "observation": "历史手绘统计展板",
+            "instruction": "保留抽象视觉关系：历史手绘统计展板；不保留原题材元素。",
+            "scope": "style_identity",
+            "stability": "core",
+            "control": "LOCKED",
+            "confidence": "medium",
+            "priority": "medium",
+            "validation": "pending",
+            "evidence_refs": [
+              "REF-1"
+            ],
+            "condition": null,
+            "adaptation": null
+          }
+        ]
+      },
+      "color": {
+        "status": "observed",
+        "rules": [
+          {
+            "id": "R2",
+            "observation": "暖纸底、黄蓝红夹黑",
+            "instruction": "保留抽象视觉关系：暖纸底、黄蓝红夹黑；不保留原题材元素。",
+            "scope": "color",
+            "stability": "core",
+            "control": "LOCKED",
+            "confidence": "medium",
+            "priority": "medium",
+            "validation": "pending",
+            "evidence_refs": [
+              "REF-1"
+            ],
+            "condition": null,
+            "adaptation": null
+          }
+        ]
+      },
+      "lighting": {
+        "status": "not_applicable",
+        "evidence": "无光照编码",
+        "rules": []
+      },
+      "composition": {
+        "status": "observed",
+        "rules": [
+          {
+            "id": "R4",
+            "observation": "圆心构图、上缘全大写",
+            "instruction": "锁定同心年序、楔槽标签与外圈留白；改换金额主题时重算带的视觉尺度并明确标尺。",
+            "scope": "composition",
+            "stability": "core",
+            "control": "LOCKED",
+            "confidence": "medium",
+            "priority": "high",
+            "validation": "pending",
+            "evidence_refs": [
+              "REF-1"
+            ],
+            "condition": null,
+            "adaptation": null
+          }
+        ]
+      },
+      "scale": {
+        "status": "observed",
+        "rules": [
+          {
+            "id": "R5",
+            "observation": "大同心带与细金额字",
+            "instruction": "金额与年份配对，非按人口或物价标准化；圆带厚度映射关系不从图像反算。 新素材须再校正尺度。",
+            "scope": "scale",
+            "stability": "core",
+            "control": "LOCKED",
+            "confidence": "medium",
+            "priority": "high",
+            "validation": "pending",
+            "evidence_refs": [
+              "REF-1"
+            ],
+            "condition": null,
+            "adaptation": null
+          }
+        ]
+      },
+      "shape_and_markmaking": {
+        "status": "observed",
+        "rules": [
+          {
+            "id": "R6",
+            "observation": "平涂圆带与楔状金额槽",
+            "instruction": "年份沿圈层向外递进，美元标签落在中心及楔形开口附近。",
+            "scope": "shape_and_markmaking",
+            "stability": "core",
+            "control": "LOCKED",
+            "confidence": "medium",
+            "priority": "medium",
+            "validation": "pending",
+            "evidence_refs": [
+              "REF-1"
+            ],
+            "condition": null,
+            "adaptation": null
+          }
+        ]
+      },
+      "edges": {
+        "status": "observed",
+        "rules": [
+          {
+            "id": "R7",
+            "observation": "手绘轮廓略有起伏",
+            "instruction": "保留抽象视觉关系：手绘轮廓略有起伏；不保留原题材元素。",
+            "scope": "edges",
+            "stability": "core",
+            "control": "LOCKED",
+            "confidence": "medium",
+            "priority": "medium",
+            "validation": "pending",
+            "evidence_refs": [
+              "REF-1"
+            ],
+            "condition": null,
+            "adaptation": null
+          }
+        ]
+      },
+      "finish": {
+        "status": "observed",
+        "rules": [
+          {
+            "id": "R8",
+            "observation": "馆藏扫描保留边缘磨损",
+            "instruction": "保留抽象视觉关系：馆藏扫描保留边缘磨损；不保留原题材元素。",
+            "scope": "finish",
+            "stability": "instance",
+            "control": "ADAPTIVE",
+            "confidence": "medium",
+            "priority": "medium",
+            "validation": "pending",
+            "evidence_refs": [
+              "REF-1"
+            ],
+            "condition": null,
+            "adaptation": {
+              "trigger": "变更题材、载体或发布尺寸",
+              "preserve": "数据可读性与主次层级",
+              "allowed_changes": "改动媒介观感或细节完成度",
+              "fallback": "用净底并注明差异",
+              "guardrails": [
+                "R4",
+                "R5"
+              ]
+            }
+          }
+        ]
+      },
+      "information_density": {
+        "status": "observed",
+        "rules": [
+          {
+            "id": "R9",
+            "observation": "中心密、外围留白",
+            "instruction": "换主题仍保留疏密职责：中心密、外围留白",
+            "scope": "information_density",
+            "stability": "core",
+            "control": "LOCKED",
+            "confidence": "medium",
+            "priority": "medium",
+            "validation": "pending",
+            "evidence_refs": [
+              "REF-1"
+            ],
+            "condition": null,
+            "adaptation": null
+          }
+        ]
+      },
+      "material_and_texture": {
+        "status": "observed",
+        "rules": [
+          {
+            "id": "R10",
+            "observation": "扫描可见纸边旧损，不强制复刻老化",
+            "instruction": "保留抽象视觉关系：扫描可见纸边旧损，不强制复刻老化；不保留原题材元素。",
+            "scope": "material_and_texture",
+            "stability": "instance",
+            "control": "ADAPTIVE",
+            "confidence": "medium",
+            "priority": "medium",
+            "validation": "pending",
+            "evidence_refs": [
+              "REF-1"
+            ],
+            "condition": null,
+            "adaptation": {
+              "trigger": "变更题材、载体或发布尺寸",
+              "preserve": "数据可读性与主次层级",
+              "allowed_changes": "改动媒介观感或细节完成度",
+              "fallback": "用净底并注明差异",
+              "guardrails": [
+                "R4",
+                "R5"
+              ]
+            }
+          }
+        ]
+      },
+      "subject_form_grammar": {
+        "status": "observed",
+        "rules": [
+          {
+            "id": "R11",
+            "observation": "圆带按日期外拓",
+            "instruction": "保留抽象视觉关系：圆带按日期外拓；不保留原题材元素。",
+            "scope": "subject_form_grammar",
+            "stability": "core",
+            "control": "LOCKED",
+            "confidence": "medium",
+            "priority": "medium",
+            "validation": "pending",
+            "evidence_refs": [
+              "REF-1"
+            ],
+            "condition": null,
+            "adaptation": null
+          }
+        ]
+      },
+      "visual_anchors": {
+        "status": "observed",
+        "rules": [
+          {
+            "id": "R12",
+            "observation": "黑色圆心先被看见",
+            "instruction": "将主焦点重分配给目标主题的对应信息：黑色圆心先被看见",
+            "scope": "visual_anchors",
+            "stability": "core",
+            "control": "LOCKED",
+            "confidence": "medium",
+            "priority": "medium",
+            "validation": "pending",
+            "evidence_refs": [
+              "REF-1"
+            ],
+            "condition": null,
+            "adaptation": null
+          }
+        ]
+      },
+      "tension": {
+        "status": "observed",
+        "rules": [
+          {
+            "id": "R13",
+            "observation": "规整几何对断开的楔槽",
+            "instruction": "保留抽象视觉关系：规整几何对断开的楔槽；不保留原题材元素。",
+            "scope": "tension",
+            "stability": "core",
+            "control": "LOCKED",
+            "confidence": "medium",
+            "priority": "medium",
+            "validation": "pending",
+            "evidence_refs": [
+              "REF-1"
+            ],
+            "condition": null,
+            "adaptation": null
+          }
+        ]
+      }
+    },
+    "print_characteristics": {
+      "status": "uncertain",
+      "substrate": null,
+      "ink_behavior": null,
+      "halftone_and_grain": null,
+      "registration_and_edges": null,
+      "aging": null,
+      "special_finishes": null,
+      "process_inference": "仅图面观感：扫描可见纸边旧损，不强制复刻老化",
+      "rules": []
+    },
+    "color_strategy": {
+      "type": "relational",
+      "fixed_colors": [],
+      "relational_constraints": [
+        "暖纸底、黄蓝红夹黑",
+        "年份沿圈层向外递进，美元标签落在中心及楔形开口附近。"
+      ],
+      "adaptive_range": "允许换色相，类别语义和数值顺序应重新核对。",
+      "measurement_basis": "not_measured"
+    },
+    "control_policy": {
+      "locked_rule_ids": [
+        "R1",
+        "R2",
+        "R4",
+        "R5",
+        "R6",
+        "R7",
+        "R9",
+        "R11",
+        "R12",
+        "R13"
+      ],
+      "adaptive_rule_ids": [
+        "R8",
+        "R10"
+      ]
+    },
+    "adaptation_rules": [],
+    "uncertainties": [
+      "约1900 年巴黎博览会；图上年份始于1875，完整原表及口径待核。",
+      "单图假设，无跨主题结果"
+    ],
+    "validation_records": [],
+    "change_log": [],
+    "schema_migration": null
+  },
+  "generation_config": null,
+  "validation_report": {
+    "structure_checks": [
+      "十三维字段、唯一规则 ID、来源和控制层引用"
+    ],
+    "prompt_consistency": "pending",
+    "locked_compliance": "not_assessed",
+    "theme_recognizability": "not_assessed",
+    "old_theme_residue": "not_assessed",
+    "visual_reproduction": "pending",
+    "reuse_tests": "pending",
+    "unresolved_issues": [
+      "约1900 年巴黎博览会；图上年份始于1875，完整原表及口径待核。"
+    ]
+  }
+}

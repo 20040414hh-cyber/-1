@@ -1,0 +1,360 @@
+{
+  "schema_version": "3.0",
+  "task": "create_profile",
+  "style_profile": {
+    "style_id": "VSCF_IIG_0057",
+    "style_version": "1.0",
+    "parent_style_id": null,
+    "parent_version": null,
+    "reference_status": "single_image_hypothesis",
+    "references": [
+      {
+        "reference_id": "REF-1",
+        "url": "https://ourworldindata.org/grapher/distribution-of-population-between-different-poverty-thresholds-historical.png",
+        "publication_url": "https://ourworldindata.org/grapher/distribution-of-population-between-different-poverty-thresholds-historical",
+        "inspection_status": "inspected",
+        "summary": "横轴年份、纵轴占比、从暖到冷的连续分带、右端分类。"
+      }
+    ],
+    "style_definition": "简约发布型统计图",
+    "dimensions": {
+      "style_identity": {
+        "status": "observed",
+        "rules": [
+          {
+            "id": "R1",
+            "observation": "简约发布型统计图",
+            "instruction": "保留抽象视觉关系：简约发布型统计图；不保留原题材元素。",
+            "scope": "style_identity",
+            "stability": "core",
+            "control": "LOCKED",
+            "confidence": "medium",
+            "priority": "medium",
+            "validation": "pending",
+            "evidence_refs": [
+              "REF-1"
+            ],
+            "condition": null,
+            "adaptation": null
+          }
+        ]
+      },
+      "color": {
+        "status": "observed",
+        "rules": [
+          {
+            "id": "R2",
+            "observation": "白底下暖上蓝的分带",
+            "instruction": "保留抽象视觉关系：白底下暖上蓝的分带；不保留原题材元素。",
+            "scope": "color",
+            "stability": "core",
+            "control": "LOCKED",
+            "confidence": "medium",
+            "priority": "medium",
+            "validation": "pending",
+            "evidence_refs": [
+              "REF-1"
+            ],
+            "condition": null,
+            "adaptation": null
+          }
+        ]
+      },
+      "lighting": {
+        "status": "not_applicable",
+        "evidence": "无作用",
+        "rules": []
+      },
+      "composition": {
+        "status": "observed",
+        "rules": [
+          {
+            "id": "R4",
+            "observation": "标题上方与右标签栏",
+            "instruction": "保留分带边界、端点直标和百分比分母；改新阈值时重划互斥区间与色序。",
+            "scope": "composition",
+            "stability": "core",
+            "control": "LOCKED",
+            "confidence": "medium",
+            "priority": "high",
+            "validation": "pending",
+            "evidence_refs": [
+              "REF-1"
+            ],
+            "condition": null,
+            "adaptation": null
+          }
+        ]
+      },
+      "scale": {
+        "status": "observed",
+        "rules": [
+          {
+            "id": "R5",
+            "observation": "百分比统一轴",
+            "instruction": "百分比堆叠；某档看相邻边界差，不是上边界的总高度。 新素材须再校正尺度。",
+            "scope": "scale",
+            "stability": "core",
+            "control": "LOCKED",
+            "confidence": "medium",
+            "priority": "high",
+            "validation": "pending",
+            "evidence_refs": [
+              "REF-1"
+            ],
+            "condition": null,
+            "adaptation": null
+          }
+        ]
+      },
+      "shape_and_markmaking": {
+        "status": "observed",
+        "rules": [
+          {
+            "id": "R6",
+            "observation": "实色层叠面",
+            "instruction": "横轴年份、纵轴占比、从暖到冷的连续分带、右端分类。",
+            "scope": "shape_and_markmaking",
+            "stability": "core",
+            "control": "LOCKED",
+            "confidence": "medium",
+            "priority": "medium",
+            "validation": "pending",
+            "evidence_refs": [
+              "REF-1"
+            ],
+            "condition": null,
+            "adaptation": null
+          }
+        ]
+      },
+      "edges": {
+        "status": "observed",
+        "rules": [
+          {
+            "id": "R7",
+            "observation": "分界线干净",
+            "instruction": "保留抽象视觉关系：分界线干净；不保留原题材元素。",
+            "scope": "edges",
+            "stability": "core",
+            "control": "LOCKED",
+            "confidence": "medium",
+            "priority": "medium",
+            "validation": "pending",
+            "evidence_refs": [
+              "REF-1"
+            ],
+            "condition": null,
+            "adaptation": null
+          }
+        ]
+      },
+      "finish": {
+        "status": "observed",
+        "rules": [
+          {
+            "id": "R8",
+            "observation": "屏幕报告完成度",
+            "instruction": "保留抽象视觉关系：屏幕报告完成度；不保留原题材元素。",
+            "scope": "finish",
+            "stability": "instance",
+            "control": "ADAPTIVE",
+            "confidence": "medium",
+            "priority": "medium",
+            "validation": "pending",
+            "evidence_refs": [
+              "REF-1"
+            ],
+            "condition": null,
+            "adaptation": {
+              "trigger": "变更题材、载体或发布尺寸",
+              "preserve": "数据可读性与主次层级",
+              "allowed_changes": "改动媒介观感或细节完成度",
+              "fallback": "用净底并注明差异",
+              "guardrails": [
+                "R4",
+                "R5"
+              ]
+            }
+          }
+        ]
+      },
+      "information_density": {
+        "status": "observed",
+        "rules": [
+          {
+            "id": "R9",
+            "observation": "图面集中、注释轻",
+            "instruction": "换主题仍保留疏密职责：图面集中、注释轻",
+            "scope": "information_density",
+            "stability": "core",
+            "control": "LOCKED",
+            "confidence": "medium",
+            "priority": "medium",
+            "validation": "pending",
+            "evidence_refs": [
+              "REF-1"
+            ],
+            "condition": null,
+            "adaptation": null
+          }
+        ]
+      },
+      "material_and_texture": {
+        "status": "observed",
+        "rules": [
+          {
+            "id": "R10",
+            "observation": "无纹理可见",
+            "instruction": "保留抽象视觉关系：无纹理可见；不保留原题材元素。",
+            "scope": "material_and_texture",
+            "stability": "instance",
+            "control": "ADAPTIVE",
+            "confidence": "medium",
+            "priority": "medium",
+            "validation": "pending",
+            "evidence_refs": [
+              "REF-1"
+            ],
+            "condition": null,
+            "adaptation": {
+              "trigger": "变更题材、载体或发布尺寸",
+              "preserve": "数据可读性与主次层级",
+              "allowed_changes": "改动媒介观感或细节完成度",
+              "fallback": "用净底并注明差异",
+              "guardrails": [
+                "R4",
+                "R5"
+              ]
+            }
+          }
+        ]
+      },
+      "subject_form_grammar": {
+        "status": "observed",
+        "rules": [
+          {
+            "id": "R11",
+            "observation": "互斥分档上下堆叠",
+            "instruction": "保留抽象视觉关系：互斥分档上下堆叠；不保留原题材元素。",
+            "scope": "subject_form_grammar",
+            "stability": "core",
+            "control": "LOCKED",
+            "confidence": "medium",
+            "priority": "medium",
+            "validation": "pending",
+            "evidence_refs": [
+              "REF-1"
+            ],
+            "condition": null,
+            "adaptation": null
+          }
+        ]
+      },
+      "visual_anchors": {
+        "status": "observed",
+        "rules": [
+          {
+            "id": "R12",
+            "observation": "底部大面积红带",
+            "instruction": "将主焦点重分配给目标主题的对应信息：底部大面积红带",
+            "scope": "visual_anchors",
+            "stability": "core",
+            "control": "LOCKED",
+            "confidence": "medium",
+            "priority": "medium",
+            "validation": "pending",
+            "evidence_refs": [
+              "REF-1"
+            ],
+            "condition": null,
+            "adaptation": null
+          }
+        ]
+      },
+      "tension": {
+        "status": "observed",
+        "rules": [
+          {
+            "id": "R13",
+            "observation": "早期平缓后期快速换带",
+            "instruction": "保留抽象视觉关系：早期平缓后期快速换带；不保留原题材元素。",
+            "scope": "tension",
+            "stability": "core",
+            "control": "LOCKED",
+            "confidence": "medium",
+            "priority": "medium",
+            "validation": "pending",
+            "evidence_refs": [
+              "REF-1"
+            ],
+            "condition": null,
+            "adaptation": null
+          }
+        ]
+      }
+    },
+    "print_characteristics": {
+      "status": "uncertain",
+      "substrate": null,
+      "ink_behavior": null,
+      "halftone_and_grain": null,
+      "registration_and_edges": null,
+      "aging": null,
+      "special_finishes": null,
+      "process_inference": "仅图面观感：无纹理可见",
+      "rules": []
+    },
+    "color_strategy": {
+      "type": "relational",
+      "fixed_colors": [],
+      "relational_constraints": [
+        "白底下暖上蓝的分带",
+        "横轴年份、纵轴占比、从暖到冷的连续分带、右端分类。"
+      ],
+      "adaptive_range": "允许换色相，类别语义和数值顺序应重新核对。",
+      "measurement_basis": "not_measured"
+    },
+    "control_policy": {
+      "locked_rule_ids": [
+        "R1",
+        "R2",
+        "R4",
+        "R5",
+        "R6",
+        "R7",
+        "R9",
+        "R11",
+        "R12",
+        "R13"
+      ],
+      "adaptive_rule_ids": [
+        "R8",
+        "R10"
+      ]
+    },
+    "adaptation_rules": [],
+    "uncertainties": [
+      "图示 1820–2018；消费/收入历史估算可比性和分段阈值按源页，不自行补齐。",
+      "单图假设，无跨主题结果"
+    ],
+    "validation_records": [],
+    "change_log": [],
+    "schema_migration": null
+  },
+  "generation_config": null,
+  "validation_report": {
+    "structure_checks": [
+      "十三维字段、唯一规则 ID、来源和控制层引用"
+    ],
+    "prompt_consistency": "pending",
+    "locked_compliance": "not_assessed",
+    "theme_recognizability": "not_assessed",
+    "old_theme_residue": "not_assessed",
+    "visual_reproduction": "pending",
+    "reuse_tests": "pending",
+    "unresolved_issues": [
+      "图示 1820–2018；消费/收入历史估算可比性和分段阈值按源页，不自行补齐。"
+    ]
+  }
+}

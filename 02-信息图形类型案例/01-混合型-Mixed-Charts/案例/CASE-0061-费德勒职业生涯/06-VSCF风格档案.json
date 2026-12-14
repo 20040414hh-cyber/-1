@@ -1,0 +1,360 @@
+{
+  "schema_version": "3.0",
+  "task": "create_profile",
+  "style_profile": {
+    "style_id": "VSCF_IIG_0061",
+    "style_version": "1.0",
+    "parent_style_id": null,
+    "parent_version": null,
+    "reference_status": "single_image_hypothesis",
+    "references": [
+      {
+        "reference_id": "REF-1",
+        "url": "https://iibawards-prod.s3.amazonaws.com/projects/images/000/006/050/large.png?1693517665",
+        "publication_url": "https://www.informationisbeautifulawards.com/showcase/6050-the-journey-of-a-tennis-icon",
+        "inspection_status": "inspected",
+        "summary": "生涯折线、按场地和等级的模块、环形比例和胜率，用淡粉与冷色系分层。"
+      }
+    ],
+    "style_definition": "体育长卷数据档案",
+    "dimensions": {
+      "style_identity": {
+        "status": "observed",
+        "rules": [
+          {
+            "id": "R1",
+            "observation": "体育长卷数据档案",
+            "instruction": "保留抽象视觉关系：体育长卷数据档案；不保留原题材元素。",
+            "scope": "style_identity",
+            "stability": "core",
+            "control": "LOCKED",
+            "confidence": "medium",
+            "priority": "medium",
+            "validation": "pending",
+            "evidence_refs": [
+              "REF-1"
+            ],
+            "condition": null,
+            "adaptation": null
+          }
+        ]
+      },
+      "color": {
+        "status": "observed",
+        "rules": [
+          {
+            "id": "R2",
+            "observation": "浅粉白底、偏冷图区",
+            "instruction": "保留抽象视觉关系：浅粉白底、偏冷图区；不保留原题材元素。",
+            "scope": "color",
+            "stability": "core",
+            "control": "LOCKED",
+            "confidence": "medium",
+            "priority": "medium",
+            "validation": "pending",
+            "evidence_refs": [
+              "REF-1"
+            ],
+            "condition": null,
+            "adaptation": null
+          }
+        ]
+      },
+      "lighting": {
+        "status": "not_applicable",
+        "evidence": "平面图不编码光照",
+        "rules": []
+      },
+      "composition": {
+        "status": "observed",
+        "rules": [
+          {
+            "id": "R4",
+            "observation": "纵向章节",
+            "instruction": "锁定同一主体纵向串节、不同标尺独立；用目标主题的数据重选模块，不套入原选手比赛形状。",
+            "scope": "composition",
+            "stability": "core",
+            "control": "LOCKED",
+            "confidence": "medium",
+            "priority": "high",
+            "validation": "pending",
+            "evidence_refs": [
+              "REF-1"
+            ],
+            "condition": null,
+            "adaptation": null
+          }
+        ]
+      },
+      "scale": {
+        "status": "observed",
+        "rules": [
+          {
+            "id": "R5",
+            "observation": "纵向总览加局部多图",
+            "instruction": "各模块分母不同，不跨图比较面积或把赛季与累计冠军混算。 新素材须再校正尺度。",
+            "scope": "scale",
+            "stability": "core",
+            "control": "LOCKED",
+            "confidence": "medium",
+            "priority": "high",
+            "validation": "pending",
+            "evidence_refs": [
+              "REF-1"
+            ],
+            "condition": null,
+            "adaptation": null
+          }
+        ]
+      },
+      "shape_and_markmaking": {
+        "status": "observed",
+        "rules": [
+          {
+            "id": "R6",
+            "observation": "折线、环形和小多图",
+            "instruction": "生涯折线、按场地和等级的模块、环形比例和胜率，用淡粉与冷色系分层。",
+            "scope": "shape_and_markmaking",
+            "stability": "core",
+            "control": "LOCKED",
+            "confidence": "medium",
+            "priority": "medium",
+            "validation": "pending",
+            "evidence_refs": [
+              "REF-1"
+            ],
+            "condition": null,
+            "adaptation": null
+          }
+        ]
+      },
+      "edges": {
+        "status": "observed",
+        "rules": [
+          {
+            "id": "R7",
+            "observation": "弱分割与清晰迹线",
+            "instruction": "保留抽象视觉关系：弱分割与清晰迹线；不保留原题材元素。",
+            "scope": "edges",
+            "stability": "core",
+            "control": "LOCKED",
+            "confidence": "medium",
+            "priority": "medium",
+            "validation": "pending",
+            "evidence_refs": [
+              "REF-1"
+            ],
+            "condition": null,
+            "adaptation": null
+          }
+        ]
+      },
+      "finish": {
+        "status": "observed",
+        "rules": [
+          {
+            "id": "R8",
+            "observation": "数字编辑长版",
+            "instruction": "保留抽象视觉关系：数字编辑长版；不保留原题材元素。",
+            "scope": "finish",
+            "stability": "instance",
+            "control": "ADAPTIVE",
+            "confidence": "medium",
+            "priority": "medium",
+            "validation": "pending",
+            "evidence_refs": [
+              "REF-1"
+            ],
+            "condition": null,
+            "adaptation": {
+              "trigger": "变更题材、载体或发布尺寸",
+              "preserve": "数据可读性与主次层级",
+              "allowed_changes": "改动媒介观感或细节完成度",
+              "fallback": "用净底并注明差异",
+              "guardrails": [
+                "R4",
+                "R5"
+              ]
+            }
+          }
+        ]
+      },
+      "information_density": {
+        "status": "observed",
+        "rules": [
+          {
+            "id": "R9",
+            "observation": "章节之间留白",
+            "instruction": "换主题仍保留疏密职责：章节之间留白",
+            "scope": "information_density",
+            "stability": "core",
+            "control": "LOCKED",
+            "confidence": "medium",
+            "priority": "medium",
+            "validation": "pending",
+            "evidence_refs": [
+              "REF-1"
+            ],
+            "condition": null,
+            "adaptation": null
+          }
+        ]
+      },
+      "material_and_texture": {
+        "status": "observed",
+        "rules": [
+          {
+            "id": "R10",
+            "observation": "无可确认纸材",
+            "instruction": "保留抽象视觉关系：无可确认纸材；不保留原题材元素。",
+            "scope": "material_and_texture",
+            "stability": "instance",
+            "control": "ADAPTIVE",
+            "confidence": "medium",
+            "priority": "medium",
+            "validation": "pending",
+            "evidence_refs": [
+              "REF-1"
+            ],
+            "condition": null,
+            "adaptation": {
+              "trigger": "变更题材、载体或发布尺寸",
+              "preserve": "数据可读性与主次层级",
+              "allowed_changes": "改动媒介观感或细节完成度",
+              "fallback": "用净底并注明差异",
+              "guardrails": [
+                "R4",
+                "R5"
+              ]
+            }
+          }
+        ]
+      },
+      "subject_form_grammar": {
+        "status": "observed",
+        "rules": [
+          {
+            "id": "R11",
+            "observation": "用一人连接异构指标",
+            "instruction": "保留抽象视觉关系：用一人连接异构指标；不保留原题材元素。",
+            "scope": "subject_form_grammar",
+            "stability": "core",
+            "control": "LOCKED",
+            "confidence": "medium",
+            "priority": "medium",
+            "validation": "pending",
+            "evidence_refs": [
+              "REF-1"
+            ],
+            "condition": null,
+            "adaptation": null
+          }
+        ]
+      },
+      "visual_anchors": {
+        "status": "observed",
+        "rules": [
+          {
+            "id": "R12",
+            "observation": "肖像标题、末端桂冠式汇合",
+            "instruction": "将主焦点重分配给目标主题的对应信息：肖像标题、末端桂冠式汇合",
+            "scope": "visual_anchors",
+            "stability": "core",
+            "control": "LOCKED",
+            "confidence": "medium",
+            "priority": "medium",
+            "validation": "pending",
+            "evidence_refs": [
+              "REF-1"
+            ],
+            "condition": null,
+            "adaptation": null
+          }
+        ]
+      },
+      "tension": {
+        "status": "observed",
+        "rules": [
+          {
+            "id": "R13",
+            "observation": "连贯竖向与横向对照",
+            "instruction": "保留抽象视觉关系：连贯竖向与横向对照；不保留原题材元素。",
+            "scope": "tension",
+            "stability": "core",
+            "control": "LOCKED",
+            "confidence": "medium",
+            "priority": "medium",
+            "validation": "pending",
+            "evidence_refs": [
+              "REF-1"
+            ],
+            "condition": null,
+            "adaptation": null
+          }
+        ]
+      }
+    },
+    "print_characteristics": {
+      "status": "uncertain",
+      "substrate": null,
+      "ink_behavior": null,
+      "halftone_and_grain": null,
+      "registration_and_edges": null,
+      "aging": null,
+      "special_finishes": null,
+      "process_inference": "仅图面观感：无可确认纸材",
+      "rules": []
+    },
+    "color_strategy": {
+      "type": "relational",
+      "fixed_colors": [],
+      "relational_constraints": [
+        "浅粉白底、偏冷图区",
+        "生涯折线、按场地和等级的模块、环形比例和胜率，用淡粉与冷色系分层。"
+      ],
+      "adaptive_range": "允许换色相，类别语义和数值顺序应重新核对。",
+      "measurement_basis": "not_measured"
+    },
+    "control_policy": {
+      "locked_rule_ids": [
+        "R1",
+        "R2",
+        "R4",
+        "R5",
+        "R6",
+        "R7",
+        "R9",
+        "R11",
+        "R12",
+        "R13"
+      ],
+      "adaptive_rule_ids": [
+        "R8",
+        "R10"
+      ]
+    },
+    "adaptation_rules": [],
+    "uncertainties": [
+      "作者 Aakarsh 创作者展档；采样规则、胜率分母和数据截至点待核。",
+      "单图假设，无跨主题结果"
+    ],
+    "validation_records": [],
+    "change_log": [],
+    "schema_migration": null
+  },
+  "generation_config": null,
+  "validation_report": {
+    "structure_checks": [
+      "十三维字段、唯一规则 ID、来源和控制层引用"
+    ],
+    "prompt_consistency": "pending",
+    "locked_compliance": "not_assessed",
+    "theme_recognizability": "not_assessed",
+    "old_theme_residue": "not_assessed",
+    "visual_reproduction": "pending",
+    "reuse_tests": "pending",
+    "unresolved_issues": [
+      "作者 Aakarsh 创作者展档；采样规则、胜率分母和数据截至点待核。"
+    ]
+  }
+}
