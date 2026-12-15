@@ -1,0 +1,341 @@
+{
+  "schema_version": "3.0",
+  "task": "create_profile",
+  "style_profile": {
+    "style_id": "VSCF_IIG_0074",
+    "style_version": "1.0",
+    "parent_style_id": null,
+    "parent_version": null,
+    "reference_status": "single_image_hypothesis",
+    "references": [
+      {
+        "reference_id": "REF-1",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Minard%E2%80%99s_map_of_French_wine_exports_for_1864.jpg",
+        "publication_url": "https://commons.wikimedia.org/wiki/File:Minard%E2%80%99s_map_of_French_wine_exports_for_1864.jpg",
+        "inspection_status": "inspected",
+        "summary": "浅色底地图、赭色流带，宽度沿流向分叉变化；右上是另一尺度的统计插图"
+      }
+    ],
+    "style_definition": "历史流向地图",
+    "dimensions": {
+      "style_identity": {
+        "status": "observed",
+        "rules": [
+          {
+            "id": "R1",
+            "observation": "历史流向地图",
+            "instruction": "保留「历史流向地图」所体现的视觉层级或对比关系，不照搬原主题。",
+            "scope": "style_identity",
+            "stability": "core",
+            "control": "LOCKED",
+            "confidence": "medium",
+            "priority": "medium",
+            "validation": "pending",
+            "evidence_refs": [
+              "REF-1"
+            ],
+            "condition": null,
+            "adaptation": null
+          }
+        ]
+      },
+      "color": {
+        "status": "observed",
+        "rules": [
+          {
+            "id": "R2",
+            "observation": "灰白底和单主色流带",
+            "instruction": "保留「灰白底和单主色流带」所体现的视觉层级或对比关系，不照搬原主题。",
+            "scope": "color",
+            "stability": "core",
+            "control": "LOCKED",
+            "confidence": "medium",
+            "priority": "medium",
+            "validation": "pending",
+            "evidence_refs": [
+              "REF-1"
+            ],
+            "condition": null,
+            "adaptation": null
+          }
+        ]
+      },
+      "lighting": {
+        "status": "not_applicable",
+        "rules": []
+      },
+      "composition": {
+        "status": "observed",
+        "rules": [
+          {
+            "id": "R4",
+            "observation": "横幅地图与边角插图",
+            "instruction": "锁定低对比底图、带宽编码与分叉层级。",
+            "scope": "composition",
+            "stability": "core",
+            "control": "LOCKED",
+            "confidence": "medium",
+            "priority": "high",
+            "validation": "pending",
+            "evidence_refs": [
+              "REF-1"
+            ],
+            "condition": null,
+            "adaptation": null
+          }
+        ]
+      },
+      "scale": {
+        "status": "observed",
+        "rules": [
+          {
+            "id": "R5",
+            "observation": "流带压过底图",
+            "instruction": "保留「流带压过底图」所体现的视觉层级或对比关系，不照搬原主题。",
+            "scope": "scale",
+            "stability": "core",
+            "control": "LOCKED",
+            "confidence": "medium",
+            "priority": "medium",
+            "validation": "pending",
+            "evidence_refs": [
+              "REF-1"
+            ],
+            "condition": null,
+            "adaptation": null
+          }
+        ]
+      },
+      "shape_and_markmaking": {
+        "status": "observed",
+        "rules": [
+          {
+            "id": "R6",
+            "observation": "有宽度的连续带",
+            "instruction": "保留「有宽度的连续带」所体现的视觉层级或对比关系，不照搬原主题。",
+            "scope": "shape_and_markmaking",
+            "stability": "core",
+            "control": "LOCKED",
+            "confidence": "medium",
+            "priority": "medium",
+            "validation": "pending",
+            "evidence_refs": [
+              "REF-1"
+            ],
+            "condition": null,
+            "adaptation": null
+          }
+        ]
+      },
+      "edges": {
+        "status": "observed",
+        "rules": [
+          {
+            "id": "R7",
+            "observation": "路径平滑、地图细描",
+            "instruction": "保留「路径平滑、地图细描」所体现的视觉层级或对比关系，不照搬原主题。",
+            "scope": "edges",
+            "stability": "core",
+            "control": "LOCKED",
+            "confidence": "medium",
+            "priority": "medium",
+            "validation": "pending",
+            "evidence_refs": [
+              "REF-1"
+            ],
+            "condition": null,
+            "adaptation": null
+          }
+        ]
+      },
+      "finish": {
+        "status": "observed",
+        "rules": [
+          {
+            "id": "R8",
+            "observation": "馆藏转录图",
+            "instruction": "替换地区、年代和量纲；没有守恒数据不强制让出入带守恒。",
+            "scope": "finish",
+            "stability": "conditional",
+            "control": "ADAPTIVE",
+            "confidence": "medium",
+            "priority": "medium",
+            "validation": "pending",
+            "evidence_refs": [
+              "REF-1"
+            ],
+            "condition": null,
+            "adaptation": null
+          }
+        ]
+      },
+      "information_density": {
+        "status": "observed",
+        "rules": [
+          {
+            "id": "R9",
+            "observation": "焦点在欧洲附近",
+            "instruction": "保留「焦点在欧洲附近」所体现的视觉层级或对比关系，不照搬原主题。",
+            "scope": "information_density",
+            "stability": "core",
+            "control": "LOCKED",
+            "confidence": "medium",
+            "priority": "medium",
+            "validation": "pending",
+            "evidence_refs": [
+              "REF-1"
+            ],
+            "condition": null,
+            "adaptation": null
+          }
+        ]
+      },
+      "material_and_texture": {
+        "status": "observed",
+        "rules": [
+          {
+            "id": "R10",
+            "observation": "浅底、未证实工艺",
+            "instruction": "替换地区、年代和量纲；没有守恒数据不强制让出入带守恒。",
+            "scope": "material_and_texture",
+            "stability": "conditional",
+            "control": "ADAPTIVE",
+            "confidence": "medium",
+            "priority": "medium",
+            "validation": "pending",
+            "evidence_refs": [
+              "REF-1"
+            ],
+            "condition": null,
+            "adaptation": null
+          }
+        ]
+      },
+      "subject_form_grammar": {
+        "status": "observed",
+        "rules": [
+          {
+            "id": "R11",
+            "observation": "流线由来源分向多个目的地",
+            "instruction": "锁定低对比底图、带宽编码与分叉层级。",
+            "scope": "subject_form_grammar",
+            "stability": "core",
+            "control": "LOCKED",
+            "confidence": "medium",
+            "priority": "high",
+            "validation": "pending",
+            "evidence_refs": [
+              "REF-1"
+            ],
+            "condition": null,
+            "adaptation": null
+          }
+        ]
+      },
+      "visual_anchors": {
+        "status": "observed",
+        "rules": [
+          {
+            "id": "R12",
+            "observation": "欧洲前的主干",
+            "instruction": "保留「欧洲前的主干」所体现的视觉层级或对比关系，不照搬原主题。",
+            "scope": "visual_anchors",
+            "stability": "core",
+            "control": "LOCKED",
+            "confidence": "medium",
+            "priority": "medium",
+            "validation": "pending",
+            "evidence_refs": [
+              "REF-1"
+            ],
+            "condition": null,
+            "adaptation": null
+          }
+        ]
+      },
+      "tension": {
+        "status": "observed",
+        "rules": [
+          {
+            "id": "R13",
+            "observation": "宽带重量和稀疏底图",
+            "instruction": "保留「宽带重量和稀疏底图」所体现的视觉层级或对比关系，不照搬原主题。",
+            "scope": "tension",
+            "stability": "core",
+            "control": "LOCKED",
+            "confidence": "medium",
+            "priority": "medium",
+            "validation": "pending",
+            "evidence_refs": [
+              "REF-1"
+            ],
+            "condition": null,
+            "adaptation": null
+          }
+        ]
+      }
+    },
+    "print_characteristics": {
+      "status": "uncertain",
+      "substrate": null,
+      "ink_behavior": null,
+      "halftone_and_grain": null,
+      "registration_and_edges": null,
+      "aging": null,
+      "special_finishes": null,
+      "process_inference": "平涂、墨色与纸面等为扫描画面的观感，不断言原印刷工艺。",
+      "rules": []
+    },
+    "color_strategy": {
+      "type": "relational",
+      "fixed_colors": [],
+      "relational_constraints": [
+        "灰白底和单主色流带"
+      ],
+      "adaptive_range": "按新主题语义与可读性调整色相，保留明暗／前景对比",
+      "measurement_basis": "not_measured"
+    },
+    "control_policy": {
+      "locked_rule_ids": [
+        "R1",
+        "R2",
+        "R4",
+        "R5",
+        "R6",
+        "R7",
+        "R9",
+        "R11",
+        "R12",
+        "R13"
+      ],
+      "adaptive_rule_ids": [
+        "R8",
+        "R10"
+      ]
+    },
+    "adaptation_rules": [],
+    "uncertainties": [
+      "Charles Minard 1865 年制作，数据对应 1864 年海运；单位换算和全表待查原图",
+      "单图观察，尚无迁移结果"
+    ],
+    "validation_records": [],
+    "change_log": [],
+    "schema_migration": null
+  },
+  "generation_config": null,
+  "validation_report": {
+    "structure_checks": [
+      "十三维字段、唯一规则 ID、来源和控制层引用"
+    ],
+    "prompt_consistency": "pending",
+    "locked_compliance": "not_assessed",
+    "theme_recognizability": "not_assessed",
+    "old_theme_residue": "not_assessed",
+    "visual_reproduction": "pending",
+    "reuse_tests": "pending",
+    "unresolved_issues": [
+      "Charles Minard 1865 年制作，数据对应 1864 年海运；单位换算和全表待查原图",
+      "单图观察，尚无迁移结果"
+    ]
+  }
+}

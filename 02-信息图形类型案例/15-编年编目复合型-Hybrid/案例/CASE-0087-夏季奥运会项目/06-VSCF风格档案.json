@@ -1,0 +1,341 @@
+{
+  "schema_version": "3.0",
+  "task": "create_profile",
+  "style_profile": {
+    "style_id": "VSCF_IIG_0087",
+    "style_version": "1.0",
+    "parent_style_id": null,
+    "parent_version": null,
+    "reference_status": "single_image_hypothesis",
+    "references": [
+      {
+        "reference_id": "REF-1",
+        "url": "https://iibawards-prod.s3.amazonaws.com/projects/images/000/007/217/large.png?1741584159",
+        "publication_url": "https://www.informationisbeautifulawards.com/showcase/7217-summer-olympics-program",
+        "inspection_status": "inspected",
+        "summary": "一致的点网格、左侧类别名、上沿按届注记；颜色按作者图例辅助"
+      }
+    ],
+    "style_definition": "档案型项目矩阵",
+    "dimensions": {
+      "style_identity": {
+        "status": "observed",
+        "rules": [
+          {
+            "id": "R1",
+            "observation": "档案型项目矩阵",
+            "instruction": "保留「档案型项目矩阵」所体现的视觉层级或对比关系，不照搬原主题。",
+            "scope": "style_identity",
+            "stability": "core",
+            "control": "LOCKED",
+            "confidence": "medium",
+            "priority": "medium",
+            "validation": "pending",
+            "evidence_refs": [
+              "REF-1"
+            ],
+            "condition": null,
+            "adaptation": null
+          }
+        ]
+      },
+      "color": {
+        "status": "observed",
+        "rules": [
+          {
+            "id": "R2",
+            "observation": "白底稀疏四色点",
+            "instruction": "保留「白底稀疏四色点」所体现的视觉层级或对比关系，不照搬原主题。",
+            "scope": "color",
+            "stability": "core",
+            "control": "LOCKED",
+            "confidence": "medium",
+            "priority": "medium",
+            "validation": "pending",
+            "evidence_refs": [
+              "REF-1"
+            ],
+            "condition": null,
+            "adaptation": null
+          }
+        ]
+      },
+      "lighting": {
+        "status": "not_applicable",
+        "rules": []
+      },
+      "composition": {
+        "status": "observed",
+        "rules": [
+          {
+            "id": "R4",
+            "observation": "左文上年下网格",
+            "instruction": "锁定项目 ID、届次顺序和出现、首次出现的状态区分。",
+            "scope": "composition",
+            "stability": "core",
+            "control": "LOCKED",
+            "confidence": "medium",
+            "priority": "high",
+            "validation": "pending",
+            "evidence_refs": [
+              "REF-1"
+            ],
+            "condition": null,
+            "adaptation": null
+          }
+        ]
+      },
+      "scale": {
+        "status": "observed",
+        "rules": [
+          {
+            "id": "R5",
+            "observation": "列表文较小、矩阵占主",
+            "instruction": "保留「列表文较小、矩阵占主」所体现的视觉层级或对比关系，不照搬原主题。",
+            "scope": "scale",
+            "stability": "core",
+            "control": "LOCKED",
+            "confidence": "medium",
+            "priority": "medium",
+            "validation": "pending",
+            "evidence_refs": [
+              "REF-1"
+            ],
+            "condition": null,
+            "adaptation": null
+          }
+        ]
+      },
+      "shape_and_markmaking": {
+        "status": "observed",
+        "rules": [
+          {
+            "id": "R6",
+            "observation": "小点和横区线",
+            "instruction": "保留「小点和横区线」所体现的视觉层级或对比关系，不照搬原主题。",
+            "scope": "shape_and_markmaking",
+            "stability": "core",
+            "control": "LOCKED",
+            "confidence": "medium",
+            "priority": "medium",
+            "validation": "pending",
+            "evidence_refs": [
+              "REF-1"
+            ],
+            "condition": null,
+            "adaptation": null
+          }
+        ]
+      },
+      "edges": {
+        "status": "observed",
+        "rules": [
+          {
+            "id": "R7",
+            "observation": "边缘干净",
+            "instruction": "保留「边缘干净」所体现的视觉层级或对比关系，不照搬原主题。",
+            "scope": "edges",
+            "stability": "core",
+            "control": "LOCKED",
+            "confidence": "medium",
+            "priority": "medium",
+            "validation": "pending",
+            "evidence_refs": [
+              "REF-1"
+            ],
+            "condition": null,
+            "adaptation": null
+          }
+        ]
+      },
+      "finish": {
+        "status": "observed",
+        "rules": [
+          {
+            "id": "R8",
+            "observation": "静态数据图版",
+            "instruction": "迁移主题时明确空单元、大类字典和数据覆盖。",
+            "scope": "finish",
+            "stability": "conditional",
+            "control": "ADAPTIVE",
+            "confidence": "medium",
+            "priority": "medium",
+            "validation": "pending",
+            "evidence_refs": [
+              "REF-1"
+            ],
+            "condition": null,
+            "adaptation": null
+          }
+        ]
+      },
+      "information_density": {
+        "status": "observed",
+        "rules": [
+          {
+            "id": "R9",
+            "observation": "面板内密但读轴清楚",
+            "instruction": "保留「面板内密但读轴清楚」所体现的视觉层级或对比关系，不照搬原主题。",
+            "scope": "information_density",
+            "stability": "core",
+            "control": "LOCKED",
+            "confidence": "medium",
+            "priority": "medium",
+            "validation": "pending",
+            "evidence_refs": [
+              "REF-1"
+            ],
+            "condition": null,
+            "adaptation": null
+          }
+        ]
+      },
+      "material_and_texture": {
+        "status": "observed",
+        "rules": [
+          {
+            "id": "R10",
+            "observation": "无纸墨证据",
+            "instruction": "迁移主题时明确空单元、大类字典和数据覆盖。",
+            "scope": "material_and_texture",
+            "stability": "conditional",
+            "control": "ADAPTIVE",
+            "confidence": "medium",
+            "priority": "medium",
+            "validation": "pending",
+            "evidence_refs": [
+              "REF-1"
+            ],
+            "condition": null,
+            "adaptation": null
+          }
+        ]
+      },
+      "subject_form_grammar": {
+        "status": "observed",
+        "rules": [
+          {
+            "id": "R11",
+            "observation": "行组加时间列",
+            "instruction": "锁定项目 ID、届次顺序和出现、首次出现的状态区分。",
+            "scope": "subject_form_grammar",
+            "stability": "core",
+            "control": "LOCKED",
+            "confidence": "medium",
+            "priority": "high",
+            "validation": "pending",
+            "evidence_refs": [
+              "REF-1"
+            ],
+            "condition": null,
+            "adaptation": null
+          }
+        ]
+      },
+      "visual_anchors": {
+        "status": "observed",
+        "rules": [
+          {
+            "id": "R12",
+            "observation": "首个非空点",
+            "instruction": "保留「首个非空点」所体现的视觉层级或对比关系，不照搬原主题。",
+            "scope": "visual_anchors",
+            "stability": "core",
+            "control": "LOCKED",
+            "confidence": "medium",
+            "priority": "medium",
+            "validation": "pending",
+            "evidence_refs": [
+              "REF-1"
+            ],
+            "condition": null,
+            "adaptation": null
+          }
+        ]
+      },
+      "tension": {
+        "status": "observed",
+        "rules": [
+          {
+            "id": "R13",
+            "observation": "统一阵列与跨期空段",
+            "instruction": "保留「统一阵列与跨期空段」所体现的视觉层级或对比关系，不照搬原主题。",
+            "scope": "tension",
+            "stability": "core",
+            "control": "LOCKED",
+            "confidence": "medium",
+            "priority": "medium",
+            "validation": "pending",
+            "evidence_refs": [
+              "REF-1"
+            ],
+            "condition": null,
+            "adaptation": null
+          }
+        ]
+      }
+    },
+    "print_characteristics": {
+      "status": "uncertain",
+      "substrate": null,
+      "ink_behavior": null,
+      "halftone_and_grain": null,
+      "registration_and_edges": null,
+      "aging": null,
+      "special_finishes": null,
+      "process_inference": "数字图版仅作可见观感观察，不虚构基底、油墨或印刷工艺。",
+      "rules": []
+    },
+    "color_strategy": {
+      "type": "relational",
+      "fixed_colors": [],
+      "relational_constraints": [
+        "白底稀疏四色点"
+      ],
+      "adaptive_range": "按新主题语义与可读性调整色相，保留明暗／前景对比",
+      "measurement_basis": "not_measured"
+    },
+    "control_policy": {
+      "locked_rule_ids": [
+        "R1",
+        "R2",
+        "R4",
+        "R5",
+        "R6",
+        "R7",
+        "R9",
+        "R11",
+        "R12",
+        "R13"
+      ],
+      "adaptive_rule_ids": [
+        "R8",
+        "R10"
+      ]
+    },
+    "adaptation_rules": [],
+    "uncertainties": [
+      "Anastasiya Kuznetsova Tableau／展档；截图是否包含全部项目和届次待核",
+      "单图观察，尚无迁移结果"
+    ],
+    "validation_records": [],
+    "change_log": [],
+    "schema_migration": null
+  },
+  "generation_config": null,
+  "validation_report": {
+    "structure_checks": [
+      "十三维字段、唯一规则 ID、来源和控制层引用"
+    ],
+    "prompt_consistency": "pending",
+    "locked_compliance": "not_assessed",
+    "theme_recognizability": "not_assessed",
+    "old_theme_residue": "not_assessed",
+    "visual_reproduction": "pending",
+    "reuse_tests": "pending",
+    "unresolved_issues": [
+      "Anastasiya Kuznetsova Tableau／展档；截图是否包含全部项目和届次待核",
+      "单图观察，尚无迁移结果"
+    ]
+  }
+}
