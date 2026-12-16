@@ -1,0 +1,6 @@
+metric,value,unit,source_region,notes
+books_registered,239,本,底部摘要卡,Goodreads登记数
+pages_read,59700,页,底部摘要卡,原图显示59 700
+publishers,72,家,底部摘要卡,原图未注明去重规则
+authors,173,人,底部摘要卡,原图未注明去重规则
+average_rating,3.9,分,底部摘要卡,原图显示3.9（原文逗号作小数点）
