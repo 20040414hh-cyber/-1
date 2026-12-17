@@ -1,0 +1,341 @@
+{
+  "schema_version": "3.0",
+  "task": "create_profile",
+  "style_profile": {
+    "style_id": "VSCF_IIG_0108",
+    "style_version": "1.0",
+    "parent_style_id": null,
+    "parent_version": null,
+    "reference_status": "single_image_hypothesis",
+    "references": [
+      {
+        "reference_id": "REF-1",
+        "url": "https://ourworldindata.org/grapher/literacy-rate-adults.png",
+        "publication_url": "https://ourworldindata.org/grapher/literacy-rate-adults",
+        "inspection_status": "inspected",
+        "summary": "浅黄—深蓝顺序色阶表达分档；斜线是缺测，不是零；地理边界确定国家单元"
+      }
+    ],
+    "style_definition": "研究型分级设色图",
+    "dimensions": {
+      "style_identity": {
+        "status": "observed",
+        "rules": [
+          {
+            "id": "R1",
+            "observation": "研究型分级设色图",
+            "instruction": "保留「研究型分级设色图」所体现的视觉层级或对比关系，不照搬原主题。",
+            "scope": "style_identity",
+            "stability": "core",
+            "control": "LOCKED",
+            "confidence": "medium",
+            "priority": "medium",
+            "validation": "pending",
+            "evidence_refs": [
+              "REF-1"
+            ],
+            "condition": null,
+            "adaptation": null
+          }
+        ]
+      },
+      "color": {
+        "status": "observed",
+        "rules": [
+          {
+            "id": "R2",
+            "observation": "浅底和黄绿至藏蓝顺序色",
+            "instruction": "保留「浅底和黄绿至藏蓝顺序色」所体现的视觉层级或对比关系，不照搬原主题。",
+            "scope": "color",
+            "stability": "core",
+            "control": "LOCKED",
+            "confidence": "medium",
+            "priority": "medium",
+            "validation": "pending",
+            "evidence_refs": [
+              "REF-1"
+            ],
+            "condition": null,
+            "adaptation": null
+          }
+        ]
+      },
+      "lighting": {
+        "status": "not_applicable",
+        "rules": []
+      },
+      "composition": {
+        "status": "observed",
+        "rules": [
+          {
+            "id": "R4",
+            "observation": "地图居中脚注通栏",
+            "instruction": "锁定相同分类刻度、缺测纹与口径注释，并明确含替代年份。",
+            "scope": "composition",
+            "stability": "core",
+            "control": "LOCKED",
+            "confidence": "medium",
+            "priority": "high",
+            "validation": "pending",
+            "evidence_refs": [
+              "REF-1"
+            ],
+            "condition": null,
+            "adaptation": null
+          }
+        ]
+      },
+      "scale": {
+        "status": "observed",
+        "rules": [
+          {
+            "id": "R5",
+            "observation": "全球版图和小色标",
+            "instruction": "保留「全球版图和小色标」所体现的视觉层级或对比关系，不照搬原主题。",
+            "scope": "scale",
+            "stability": "core",
+            "control": "LOCKED",
+            "confidence": "medium",
+            "priority": "medium",
+            "validation": "pending",
+            "evidence_refs": [
+              "REF-1"
+            ],
+            "condition": null,
+            "adaptation": null
+          }
+        ]
+      },
+      "shape_and_markmaking": {
+        "status": "observed",
+        "rules": [
+          {
+            "id": "R6",
+            "observation": "国家面域和斜线纹",
+            "instruction": "保留「国家面域和斜线纹」所体现的视觉层级或对比关系，不照搬原主题。",
+            "scope": "shape_and_markmaking",
+            "stability": "core",
+            "control": "LOCKED",
+            "confidence": "medium",
+            "priority": "medium",
+            "validation": "pending",
+            "evidence_refs": [
+              "REF-1"
+            ],
+            "condition": null,
+            "adaptation": null
+          }
+        ]
+      },
+      "edges": {
+        "status": "observed",
+        "rules": [
+          {
+            "id": "R7",
+            "observation": "细边和清楚阶梯",
+            "instruction": "保留「细边和清楚阶梯」所体现的视觉层级或对比关系，不照搬原主题。",
+            "scope": "edges",
+            "stability": "core",
+            "control": "LOCKED",
+            "confidence": "medium",
+            "priority": "medium",
+            "validation": "pending",
+            "evidence_refs": [
+              "REF-1"
+            ],
+            "condition": null,
+            "adaptation": null
+          }
+        ]
+      },
+      "finish": {
+        "status": "observed",
+        "rules": [
+          {
+            "id": "R8",
+            "observation": "官网导出",
+            "instruction": "换资料后重新定分档和观察年；要做精确排名另备数值表。",
+            "scope": "finish",
+            "stability": "conditional",
+            "control": "ADAPTIVE",
+            "confidence": "medium",
+            "priority": "medium",
+            "validation": "pending",
+            "evidence_refs": [
+              "REF-1"
+            ],
+            "condition": null,
+            "adaptation": null
+          }
+        ]
+      },
+      "information_density": {
+        "status": "observed",
+        "rules": [
+          {
+            "id": "R9",
+            "observation": "小国需放大、图例疏",
+            "instruction": "保留「小国需放大、图例疏」所体现的视觉层级或对比关系，不照搬原主题。",
+            "scope": "information_density",
+            "stability": "core",
+            "control": "LOCKED",
+            "confidence": "medium",
+            "priority": "medium",
+            "validation": "pending",
+            "evidence_refs": [
+              "REF-1"
+            ],
+            "condition": null,
+            "adaptation": null
+          }
+        ]
+      },
+      "material_and_texture": {
+        "status": "observed",
+        "rules": [
+          {
+            "id": "R10",
+            "observation": "无印刷证据",
+            "instruction": "换资料后重新定分档和观察年；要做精确排名另备数值表。",
+            "scope": "material_and_texture",
+            "stability": "conditional",
+            "control": "ADAPTIVE",
+            "confidence": "medium",
+            "priority": "medium",
+            "validation": "pending",
+            "evidence_refs": [
+              "REF-1"
+            ],
+            "condition": null,
+            "adaptation": null
+          }
+        ]
+      },
+      "subject_form_grammar": {
+        "status": "observed",
+        "rules": [
+          {
+            "id": "R11",
+            "observation": "统一数值分档叠空间",
+            "instruction": "锁定相同分类刻度、缺测纹与口径注释，并明确含替代年份。",
+            "scope": "subject_form_grammar",
+            "stability": "core",
+            "control": "LOCKED",
+            "confidence": "medium",
+            "priority": "high",
+            "validation": "pending",
+            "evidence_refs": [
+              "REF-1"
+            ],
+            "condition": null,
+            "adaptation": null
+          }
+        ]
+      },
+      "visual_anchors": {
+        "status": "observed",
+        "rules": [
+          {
+            "id": "R12",
+            "observation": "深蓝区域与斜纹空缺",
+            "instruction": "保留「深蓝区域与斜纹空缺」所体现的视觉层级或对比关系，不照搬原主题。",
+            "scope": "visual_anchors",
+            "stability": "core",
+            "control": "LOCKED",
+            "confidence": "medium",
+            "priority": "medium",
+            "validation": "pending",
+            "evidence_refs": [
+              "REF-1"
+            ],
+            "condition": null,
+            "adaptation": null
+          }
+        ]
+      },
+      "tension": {
+        "status": "observed",
+        "rules": [
+          {
+            "id": "R13",
+            "observation": "缺测清晰度与统一分档并存",
+            "instruction": "保留「缺测清晰度与统一分档并存」所体现的视觉层级或对比关系，不照搬原主题。",
+            "scope": "tension",
+            "stability": "core",
+            "control": "LOCKED",
+            "confidence": "medium",
+            "priority": "medium",
+            "validation": "pending",
+            "evidence_refs": [
+              "REF-1"
+            ],
+            "condition": null,
+            "adaptation": null
+          }
+        ]
+      }
+    },
+    "print_characteristics": {
+      "status": "uncertain",
+      "substrate": null,
+      "ink_behavior": null,
+      "halftone_and_grain": null,
+      "registration_and_edges": null,
+      "aging": null,
+      "special_finishes": null,
+      "process_inference": "数字图版仅作可见观感观察，不虚构基底、油墨或印刷工艺。",
+      "rules": []
+    },
+    "color_strategy": {
+      "type": "relational",
+      "fixed_colors": [],
+      "relational_constraints": [
+        "浅底和黄绿至藏蓝顺序色"
+      ],
+      "adaptive_range": "按新主题语义与可读性调整色相，保留明暗／前景对比",
+      "measurement_basis": "not_measured"
+    },
+    "control_policy": {
+      "locked_rule_ids": [
+        "R1",
+        "R2",
+        "R4",
+        "R5",
+        "R6",
+        "R7",
+        "R9",
+        "R11",
+        "R12",
+        "R13"
+      ],
+      "adaptive_rule_ids": [
+        "R8",
+        "R10"
+      ]
+    },
+    "adaptation_rules": [],
+    "uncertainties": [
+      "OWID 2024 图面快照，图面源标 UNESCO Institute for Statistics (2026)；因在线源滚动更新，数据与显示年份分开",
+      "单图观察，尚无迁移结果"
+    ],
+    "validation_records": [],
+    "change_log": [],
+    "schema_migration": null
+  },
+  "generation_config": null,
+  "validation_report": {
+    "structure_checks": [
+      "十三维字段、唯一规则 ID、来源和控制层引用"
+    ],
+    "prompt_consistency": "pending",
+    "locked_compliance": "not_assessed",
+    "theme_recognizability": "not_assessed",
+    "old_theme_residue": "not_assessed",
+    "visual_reproduction": "pending",
+    "reuse_tests": "pending",
+    "unresolved_issues": [
+      "OWID 2024 图面快照，图面源标 UNESCO Institute for Statistics (2026)；因在线源滚动更新，数据与显示年份分开",
+      "单图观察，尚无迁移结果"
+    ]
+  }
+}

@@ -1,0 +1,359 @@
+{
+  "schema_version": "3.0",
+  "task": "create_profile",
+  "style_profile": {
+    "style_id": "VSCF_IIG_0104",
+    "style_version": "1.0",
+    "parent_style_id": null,
+    "parent_version": null,
+    "reference_status": "single_image_hypothesis",
+    "references": [
+      {
+        "reference_id": "REF-1",
+        "url": "https://d2pn8kiwq2w21t.cloudfront.net/original_images/infographicsuploadsinfographicsfull11145.jpg",
+        "publication_url": "https://www.jpl.nasa.gov/infographics/nasa-deep-space-network-celebrating-50-years-of-communication-and-discovery/",
+        "inspection_status": "inspected",
+        "summary": "发光波形是读向和通信隐喻，垂直线接年份、象形图标和短说明；左侧地图做站点定位"
+      }
+    ],
+    "style_definition": "太空纪念长卷",
+    "dimensions": {
+      "style_identity": {
+        "status": "observed",
+        "rules": [
+          {
+            "id": "R1",
+            "observation": "太空纪念长卷",
+            "instruction": "保留「太空纪念长卷」所体现的视觉层级或对比关系，不照搬原主题。",
+            "scope": "style_identity",
+            "stability": "core",
+            "control": "LOCKED",
+            "confidence": "medium",
+            "priority": "medium",
+            "validation": "pending",
+            "evidence_refs": [
+              "REF-1"
+            ],
+            "condition": null,
+            "adaptation": null
+          }
+        ]
+      },
+      "color": {
+        "status": "observed",
+        "rules": [
+          {
+            "id": "R2",
+            "observation": "黑蓝背景与亮蓝图标",
+            "instruction": "保留「黑蓝背景与亮蓝图标」所体现的视觉层级或对比关系，不照搬原主题。",
+            "scope": "color",
+            "stability": "core",
+            "control": "LOCKED",
+            "confidence": "medium",
+            "priority": "medium",
+            "validation": "pending",
+            "evidence_refs": [
+              "REF-1"
+            ],
+            "condition": null,
+            "adaptation": null
+          }
+        ]
+      },
+      "lighting": {
+        "status": "observed",
+        "rules": [
+          {
+            "id": "R3",
+            "observation": "设备明暗塑形、波形光感非度量",
+            "instruction": "保留「设备明暗塑形、波形光感非度量」所体现的视觉层级或对比关系，不照搬原主题。",
+            "scope": "lighting",
+            "stability": "core",
+            "control": "LOCKED",
+            "confidence": "medium",
+            "priority": "medium",
+            "validation": "pending",
+            "evidence_refs": [
+              "REF-1"
+            ],
+            "condition": null,
+            "adaptation": null
+          }
+        ]
+      },
+      "composition": {
+        "status": "observed",
+        "rules": [
+          {
+            "id": "R4",
+            "observation": "超宽画布和交错注释",
+            "instruction": "锁定从引子到长轴和事件—标记对应关系；波形只作叙事线。",
+            "scope": "composition",
+            "stability": "core",
+            "control": "LOCKED",
+            "confidence": "medium",
+            "priority": "high",
+            "validation": "pending",
+            "evidence_refs": [
+              "REF-1"
+            ],
+            "condition": null,
+            "adaptation": null
+          }
+        ]
+      },
+      "scale": {
+        "status": "observed",
+        "rules": [
+          {
+            "id": "R5",
+            "observation": "大周年字和微型事件块",
+            "instruction": "保留「大周年字和微型事件块」所体现的视觉层级或对比关系，不照搬原主题。",
+            "scope": "scale",
+            "stability": "core",
+            "control": "LOCKED",
+            "confidence": "medium",
+            "priority": "medium",
+            "validation": "pending",
+            "evidence_refs": [
+              "REF-1"
+            ],
+            "condition": null,
+            "adaptation": null
+          }
+        ]
+      },
+      "shape_and_markmaking": {
+        "status": "observed",
+        "rules": [
+          {
+            "id": "R6",
+            "observation": "细波线与平涂图标",
+            "instruction": "保留「细波线与平涂图标」所体现的视觉层级或对比关系，不照搬原主题。",
+            "scope": "shape_and_markmaking",
+            "stability": "core",
+            "control": "LOCKED",
+            "confidence": "medium",
+            "priority": "medium",
+            "validation": "pending",
+            "evidence_refs": [
+              "REF-1"
+            ],
+            "condition": null,
+            "adaptation": null
+          }
+        ]
+      },
+      "edges": {
+        "status": "observed",
+        "rules": [
+          {
+            "id": "R7",
+            "observation": "软星地硬标签",
+            "instruction": "保留「软星地硬标签」所体现的视觉层级或对比关系，不照搬原主题。",
+            "scope": "edges",
+            "stability": "core",
+            "control": "LOCKED",
+            "confidence": "medium",
+            "priority": "medium",
+            "validation": "pending",
+            "evidence_refs": [
+              "REF-1"
+            ],
+            "condition": null,
+            "adaptation": null
+          }
+        ]
+      },
+      "finish": {
+        "status": "observed",
+        "rules": [
+          {
+            "id": "R8",
+            "observation": "数字长图",
+            "instruction": "换题重新排事件，时间若不等距就明确；用适合新主题的主线，不保留天线图案。",
+            "scope": "finish",
+            "stability": "conditional",
+            "control": "ADAPTIVE",
+            "confidence": "medium",
+            "priority": "medium",
+            "validation": "pending",
+            "evidence_refs": [
+              "REF-1"
+            ],
+            "condition": null,
+            "adaptation": null
+          }
+        ]
+      },
+      "information_density": {
+        "status": "observed",
+        "rules": [
+          {
+            "id": "R9",
+            "observation": "事件局部密、背景低干扰",
+            "instruction": "保留「事件局部密、背景低干扰」所体现的视觉层级或对比关系，不照搬原主题。",
+            "scope": "information_density",
+            "stability": "core",
+            "control": "LOCKED",
+            "confidence": "medium",
+            "priority": "medium",
+            "validation": "pending",
+            "evidence_refs": [
+              "REF-1"
+            ],
+            "condition": null,
+            "adaptation": null
+          }
+        ]
+      },
+      "material_and_texture": {
+        "status": "observed",
+        "rules": [
+          {
+            "id": "R10",
+            "observation": "无纸墨证据",
+            "instruction": "换题重新排事件，时间若不等距就明确；用适合新主题的主线，不保留天线图案。",
+            "scope": "material_and_texture",
+            "stability": "conditional",
+            "control": "ADAPTIVE",
+            "confidence": "medium",
+            "priority": "medium",
+            "validation": "pending",
+            "evidence_refs": [
+              "REF-1"
+            ],
+            "condition": null,
+            "adaptation": null
+          }
+        ]
+      },
+      "subject_form_grammar": {
+        "status": "observed",
+        "rules": [
+          {
+            "id": "R11",
+            "observation": "连续主线连接独立年份块",
+            "instruction": "锁定从引子到长轴和事件—标记对应关系；波形只作叙事线。",
+            "scope": "subject_form_grammar",
+            "stability": "core",
+            "control": "LOCKED",
+            "confidence": "medium",
+            "priority": "high",
+            "validation": "pending",
+            "evidence_refs": [
+              "REF-1"
+            ],
+            "condition": null,
+            "adaptation": null
+          }
+        ]
+      },
+      "visual_anchors": {
+        "status": "observed",
+        "rules": [
+          {
+            "id": "R12",
+            "observation": "左段天线和大“50”",
+            "instruction": "保留「左段天线和大“50”」所体现的视觉层级或对比关系，不照搬原主题。",
+            "scope": "visual_anchors",
+            "stability": "core",
+            "control": "LOCKED",
+            "confidence": "medium",
+            "priority": "medium",
+            "validation": "pending",
+            "evidence_refs": [
+              "REF-1"
+            ],
+            "condition": null,
+            "adaptation": null
+          }
+        ]
+      },
+      "tension": {
+        "status": "observed",
+        "rules": [
+          {
+            "id": "R13",
+            "observation": "波形曲线与垂直引线相制",
+            "instruction": "保留「波形曲线与垂直引线相制」所体现的视觉层级或对比关系，不照搬原主题。",
+            "scope": "tension",
+            "stability": "core",
+            "control": "LOCKED",
+            "confidence": "medium",
+            "priority": "medium",
+            "validation": "pending",
+            "evidence_refs": [
+              "REF-1"
+            ],
+            "condition": null,
+            "adaptation": null
+          }
+        ]
+      }
+    },
+    "print_characteristics": {
+      "status": "uncertain",
+      "substrate": null,
+      "ink_behavior": null,
+      "halftone_and_grain": null,
+      "registration_and_edges": null,
+      "aging": null,
+      "special_finishes": null,
+      "process_inference": "数字图版仅作可见观感观察，不虚构基底、油墨或印刷工艺。",
+      "rules": []
+    },
+    "color_strategy": {
+      "type": "relational",
+      "fixed_colors": [],
+      "relational_constraints": [
+        "黑蓝背景与亮蓝图标"
+      ],
+      "adaptive_range": "按新主题语义与可读性调整色相，保留明暗／前景对比",
+      "measurement_basis": "not_measured"
+    },
+    "control_policy": {
+      "locked_rule_ids": [
+        "R1",
+        "R2",
+        "R3",
+        "R4",
+        "R5",
+        "R6",
+        "R7",
+        "R9",
+        "R11",
+        "R12",
+        "R13"
+      ],
+      "adaptive_rule_ids": [
+        "R8",
+        "R10"
+      ]
+    },
+    "adaptation_rules": [],
+    "uncertainties": [
+      "NASA/JPL 深空网络五十周年官方历史图版，不视作实时任务列表；出版日与事件年份分开记录",
+      "单图观察，尚无迁移结果"
+    ],
+    "validation_records": [],
+    "change_log": [],
+    "schema_migration": null
+  },
+  "generation_config": null,
+  "validation_report": {
+    "structure_checks": [
+      "十三维字段、唯一规则 ID、来源和控制层引用"
+    ],
+    "prompt_consistency": "pending",
+    "locked_compliance": "not_assessed",
+    "theme_recognizability": "not_assessed",
+    "old_theme_residue": "not_assessed",
+    "visual_reproduction": "pending",
+    "reuse_tests": "pending",
+    "unresolved_issues": [
+      "NASA/JPL 深空网络五十周年官方历史图版，不视作实时任务列表；出版日与事件年份分开记录",
+      "单图观察，尚无迁移结果"
+    ]
+  }
+}
