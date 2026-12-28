@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="600" viewBox="0 0 4800 1200" role="img" aria-label="两代之间">
+<title>两代之间</title>
+
+<defs>
+ <linearGradient id="vsteel" x1="0" y1=".28" x2="1" y2=".72"><stop stop-color="#a3adad"/><stop offset=".19" stop-color="#d8dcd7"/><stop offset=".37" stop-color="#b7bebb"/><stop offset=".57" stop-color="#e3e4da"/><stop offset=".85" stop-color="#b5bfbe"/><stop offset="1" stop-color="#919d9f"/></linearGradient>
+ <linearGradient id="vrim" x2="0" y2="1"><stop stop-color="#f3f6ee"/><stop offset=".19" stop-color="#b3bebe"/><stop offset=".89" stop-color="#758383"/><stop offset="1" stop-color="#424f50"/></linearGradient>
+ <radialGradient id="vbolt" cx=".34" cy=".24" r=".77"><stop stop-color="#eef0ea"/><stop offset=".68" stop-color="#a6b0ad"/><stop offset="1" stop-color="#687678"/></radialGradient>
+ <filter id="vgrain" color-interpolation-filters="sRGB" x="0%" y="0%" width="100%" height="100%">
+  <feTurbulence type="fractalNoise" baseFrequency=".004 .27" numOctaves="2" seed="37"/>
+  <feColorMatrix type="saturate" values="0"/><feComposite in2="SourceGraphic" operator="in"/>
+ </filter>
+ <filter id="vpress" x="-10%" y="-15%" width="120%" height="140%" color-interpolation-filters="sRGB">
+  <feGaussianBlur in="SourceAlpha" stdDeviation="6" result="soft"/>
+  <feOffset in="soft" dx="7" dy="18" result="down"/>
+  <feFlood flood-color="#ffffff" flood-opacity=".96"/><feComposite in2="down" operator="in" result="lip"/>
+  <feOffset in="soft" dx="-6" dy="-10" result="up"/><feFlood flood-color="#344042" flood-opacity=".66"/><feComposite in2="up" operator="in" result="top"/>
+  <feGaussianBlur in="SourceAlpha" stdDeviation="10"/><feOffset dx="17" dy="24"/><feComposite in="SourceAlpha" operator="out" result="inner"/>
+  <feFlood flood-color="#071114" flood-opacity=".95"/><feComposite in2="inner" operator="in" result="crease"/>
+  <feMerge><feMergeNode in="lip"/><feMergeNode in="top"/><feMergeNode in="SourceGraphic"/><feMergeNode in="crease"/></feMerge>
+ </filter>
+</defs>
+<g id="vplate">
+ <rect x="10" y="10" width="4780" height="1180" rx="86" stroke="#778385" stroke-width="10" fill="url(#vrim)"/>
+ <rect x="31" y="34" width="4738" height="1124" rx="62" fill="url(#vsteel)"/>
+ <rect x="31" y="34" width="4738" height="1124" rx="62" filter="url(#vgrain)" opacity=".32"/>
+ <rect x="85" y="88" width="4630" height="1019" rx="30" fill="none" stroke="#f5f8f0" stroke-width="8" opacity=".75"/>
+ <rect x="85" y="82" width="4630" height="1019" rx="30" fill="none" stroke="#475557" stroke-width="8"/>
+<g transform="translate(213 598)"><circle cy="8" r="69" fill="#eef1ed"/><circle r="70" fill="#4a5858"/><circle r="60" fill="url(#vbolt)"/></g>
+<g transform="translate(4587 598)"><circle cy="8" r="69" fill="#eef1ed"/><circle r="70" fill="#4a5858"/><circle r="60" fill="url(#vbolt)"/></g>
+</g>
+<g fill="none" stroke="#304046" stroke-width="100" stroke-linecap="butt" stroke-linejoin="round" transform="translate(330 108) scale(.976)" filter="url(#vpress)">
+<g id="vliang" transform="translate(0 0)">
+<path d="M58 136 H942 M98 917 V379 H892 V869 H679"/>
+<path d="M340 159 V410 Q340 598 157 737 M316 511 L423 631"/>
+<path d="M646 153 V418 Q646 608 435 770 M629 518 L764 662"/>
+</g>
+<g id="vdai" transform="translate(1080 0)">
+<path d="M299 113 Q205 344 58 466 M173 371 V918"/>
+<path d="M336 438 L917 354"/>
+<path d="M506 116 Q536 641 786 873 H914 V696"/>
+<path d="M740 94 L864 191"/>
+</g>
+<g id="vzhi" transform="translate(2160 0)">
+<path d="M411 89 L538 212"/>
+<path d="M107 351 H849 Q771 483 263 721"/>
+<path d="M61 871 L263 721 Q429 864 639 864 H939"/>
+</g>
+<g id="vjian" transform="translate(3240 0)">
+<path d="M141 118 L248 251 M104 359 V918"/>
+<path d="M402 159 H889 V866 H663"/>
+<path d="M323 368 H664 V708 H323 Z M323 537 H664"/>
+</g>
+</g>
+</svg>

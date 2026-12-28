@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2120" height="500" viewBox="0 0 4240 1000" role="img" aria-label="两代之间">
+<title>两代之间</title>
+<g fill="none" stroke="#202E31" stroke-width="100" stroke-linecap="butt" stroke-linejoin="round">
+<g id="vliang" transform="translate(0 0)">
+<path d="M58 136 H942 M98 917 V379 H892 V869 H679"/>
+<path d="M340 159 V410 Q340 598 157 737 M316 511 L423 631"/>
+<path d="M646 153 V418 Q646 608 435 770 M629 518 L764 662"/>
+</g>
+<g id="vdai" transform="translate(1080 0)">
+<path d="M299 113 Q205 344 58 466 M173 371 V918"/>
+<path d="M336 438 L917 354"/>
+<path d="M506 116 Q536 641 786 873 H914 V696"/>
+<path d="M740 94 L864 191"/>
+</g>
+<g id="vzhi" transform="translate(2160 0)">
+<path d="M411 89 L538 212"/>
+<path d="M107 351 H849 Q771 483 263 721"/>
+<path d="M61 871 L263 721 Q429 864 639 864 H939"/>
+</g>
+<g id="vjian" transform="translate(3240 0)">
+<path d="M141 118 L248 251 M104 359 V918"/>
+<path d="M402 159 H889 V866 H663"/>
+<path d="M323 368 H664 V708 H323 Z M323 537 H664"/>
+</g>
+</g>
+</svg>
