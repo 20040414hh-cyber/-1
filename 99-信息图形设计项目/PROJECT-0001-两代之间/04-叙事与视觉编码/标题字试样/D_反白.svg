@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1700" height="500" viewBox="0 0 3400 1000" role="img" aria-label="两代之间" fill="#FFFFFF" fill-rule="evenodd">
+<title>两代之间</title>
+<g id="liang" transform="translate(0 0) scale(.82 1)">
+<path d="M22 38 H978 V180 H22 Z"/>
+<path d="M46 254 H430 V381 H206 V962 H46 Z M554 254 H954 V962 H638 V824 H775 V381 H554 Z"/>
+<path d="M287 147 H430 V446 L337 759 H218 L287 441 Z"/>
+<path d="M413 420 L469 518 V633 L366 541 Z"/>
+<path d="M554 137 H695 V445 L607 759 H481 L554 445 Z"/>
+<path d="M670 432 L739 535 V654 L623 559 Z"/>
+</g>
+<g id="dai" transform="translate(860 0) scale(.82 1)">
+<path d="M230 38 H454 L283 371 L17 558 V346 L119 271 Z"/>
+<path d="M110 416 L312 278 V962 H110 Z"/>
+<path d="M367 342 L956 239 V398 L367 503 Z"/>
+<path d="M485 38 H692 V506 L799 757 V599 H968 V962 H703 L485 563 Z"/>
+<path d="M753 38 H913 L964 195 H801 Z"/>
+</g>
+<g id="zhi" transform="translate(1710 0) scale(.82 1)">
+<path d="M321 38 H584 L644 190 H381 Z"/>
+<path d="M57 258 H941 V409 L215 830 L26 752 L572 412 H57 Z"/>
+<path d="M26 752 L224 637 L459 783 H972 V962 H379 L214 838 L26 962 Z"/>
+</g>
+<g id="jian" transform="translate(2560 0) scale(.82 1)">
+<path d="M57 38 H272 L343 218 H124 Z M39 278 H216 V962 H39 Z"/>
+<path d="M372 58 H957 V962 H617 V823 H768 V214 H437 Z"/>
+<path d="M285 284 H700 V747 H285 Z M446 401 V468 H540 V401 Z M446 567 V633 H540 V567 Z"/>
+</g>
+</svg>
