@@ -1,0 +1,8 @@
+型号,全长记录或估算范围 mm,来源属性,图示取值 mm,图示宽度相对95式,双主图纸面宽 mm (1∶4),七型纸面宽 mm (1∶8),数据出处
+QBZ-95,746,论文表 1,746,1.0,186.5,93.25,https://jf2.hep.com.cn/e630f22f2c5149838355b4134f143501.pdf#page=4
+QBZ-95-1,743,展览资料,743,0.995979,,92.875,https://www.thepaper.cn/newsDetail_forward_24903163
+QBZ-95B,609,文献数据,609,0.816354,,76.125,https://www.mnd.gov.tw/File/15181#page=3
+QBZ-95B-1,609,展览资料,609,0.816354,,76.125,https://www.thepaper.cn/newsDetail_forward_24903163
+QBZ-191,约 880–950,v3 估算,915,1.226542,228.75,114.375,用户 v3 JSON · length_mm
+QBZ-192,约 780–850,v3 估算,815,1.092493,,101.875,用户 v3 JSON · length_mm
+QBU-191,约 1060–1150,v3 估算,1105,1.481233,,138.125,用户 v3 JSON · length_mm
