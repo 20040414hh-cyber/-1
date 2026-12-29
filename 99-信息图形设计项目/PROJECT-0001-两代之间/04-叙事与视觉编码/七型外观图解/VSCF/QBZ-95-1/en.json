@@ -1,0 +1,136 @@
+{
+  "schema_version": "1.0",
+  "task_type": "visual_style_cloning",
+  "locale": "en",
+  "style_profile": {
+    "id": "PROJECT-0001-STYLE-02",
+    "version": 1,
+    "name": "Cool grey profile and line studies",
+    "systems": {
+      "style_identity": {
+        "locked": [
+          "Pair a shaded industrial catalogue portrait with drafting studies on white paper."
+        ],
+        "adaptive": []
+      },
+      "color_system": {
+        "locked": [
+          "Use cool greys and isolate one identifying detail with subdued colour."
+        ],
+        "adaptive": [
+          {
+            "id": "group",
+            "cases": [
+              {
+                "id": "cold",
+                "when": "First group",
+                "use": "Use indigo and a dot."
+              },
+              {
+                "id": "warm",
+                "when": "Second group",
+                "use": "Use brick red and a square."
+              },
+              {
+                "id": "neutral",
+                "when": "Ungrouped",
+                "use": "Use graphite."
+              }
+            ],
+            "default_case": "neutral"
+          }
+        ]
+      },
+      "lighting_system": {
+        "locked": [
+          "Shape forms with soft light, narrow rim highlights and a faint soft shadow on the hero alone."
+        ],
+        "adaptive": []
+      },
+      "composition_system": {
+        "locked": [
+          "Place the model name at upper left, the full side profile centrally, detail at upper right, oblique view below it and notes at lower left inside a fine frame."
+        ],
+        "adaptive": []
+      },
+      "scale_system": {
+        "locked": [
+          "Make the hero larger than the oblique view and scale each view independently without distortion."
+        ],
+        "adaptive": []
+      },
+      "painting_language": {
+        "locked": [
+          "Model volume with gradients and fine grain. Use fine linework, Chinese sans labels and short elbow leaders."
+        ],
+        "adaptive": []
+      },
+      "edge_hierarchy": {
+        "locked": [
+          "Keep a crisp silhouette, thinner internal marks and the palest frame."
+        ],
+        "adaptive": []
+      },
+      "finish_control": {
+        "locked": [
+          "Keep surface relief on the hero and simplify supporting views to outlines with sparse interior marks."
+        ],
+        "adaptive": []
+      },
+      "information_density": {
+        "locked": [
+          "Concentrate detail at identifying features and leave space at label endpoints."
+        ],
+        "adaptive": []
+      },
+      "material_system": {
+        "locked": [
+          "Use gradual tones for matte planes and narrow bright bands for hard edges."
+        ],
+        "adaptive": []
+      },
+      "subject_system": {
+        "locked": [
+          "Preserve a complete silhouette and use the same object in each study."
+        ],
+        "adaptive": []
+      },
+      "anchor_system": {
+        "locked": [
+          "Lead with the full silhouette, then the colour accent, leaders and notes."
+        ],
+        "adaptive": []
+      },
+      "tension_system": {
+        "locked": [
+          "Contrast large and small, volume and line, neutral fields and local colour."
+        ],
+        "adaptive": []
+      }
+    },
+    "negative_prompt": [
+      "No speculative internals or dimension grids",
+      "Do not transfer reference objects, English labels or engravings",
+      "Avoid neon, heavy shadows, distortion and labels across the subject"
+    ]
+  },
+  "theme": {
+    "subject": "QBZ-95-1 updated",
+    "scene": "Static exterior plate",
+    "action": "Point right. Magazine behind the grip. High handle and smaller guard.",
+    "intent": "Show magazine position relative to the grip and distinguish recorded lengths from estimates.",
+    "text": "两代之间   /   步枪外观图解　侧  视      ·      局  部      ·      斜  视　图版   02   /   07　95 系列　/　改进型　QBZ-95-1　无托布局　弹匣在握把后方　上缘局部　提把下的长开口　弹匣　握把　后段外壳　全长记录　743 毫米　识别特征　保留高提把，握把前的护圈缩小。　斜视轮廓　外观示意　/　各图独立缩放，长度以标注为准。　全长依据　展览资料"
+  },
+  "adaptation": [
+    {
+      "rule_id": "group",
+      "case_id": "cold",
+      "target": "Magazine and family mark",
+      "instruction": "Use indigo and a dot.Keep the grip dark grey."
+    }
+  ],
+  "format": {
+    "aspect_ratio": "4:3",
+    "output_type": "single_image"
+  }
+}

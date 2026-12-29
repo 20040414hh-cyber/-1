@@ -1,0 +1,136 @@
+{
+  "schema_version": "1.0",
+  "task_type": "visual_style_cloning",
+  "locale": "zh-CN",
+  "style_profile": {
+    "id": "PROJECT-0001-STYLE-02",
+    "version": 1,
+    "name": "冷灰侧视与局部线稿",
+    "systems": {
+      "style_identity": {
+        "locked": [
+          "纸白底上组合工业图鉴式立体主图与制图线稿。"
+        ],
+        "adaptive": []
+      },
+      "color_system": {
+        "locked": [
+          "冷灰占主体，用低饱和色点出一处识别特征。"
+        ],
+        "adaptive": [
+          {
+            "id": "group",
+            "cases": [
+              {
+                "id": "cold",
+                "when": "首组",
+                "use": "用靛蓝和圆点。"
+              },
+              {
+                "id": "warm",
+                "when": "次组",
+                "use": "用砖红和方点。"
+              },
+              {
+                "id": "neutral",
+                "when": "未分组",
+                "use": "用石墨灰。"
+              }
+            ],
+            "default_case": "neutral"
+          }
+        ]
+      },
+      "lighting_system": {
+        "locked": [
+          "软光塑形，凸缘留窄高光，只给主图加浅软投影。"
+        ],
+        "adaptive": []
+      },
+      "composition_system": {
+        "locked": [
+          "横向排版，左上型号，完整侧视居中，右上局部，右下斜视，左下说明表，四边细框。"
+        ],
+        "adaptive": []
+      },
+      "scale_system": {
+        "locked": [
+          "主图明显大于斜视图，各视图独立等比缩放。"
+        ],
+        "adaptive": []
+      },
+      "painting_language": {
+        "locked": [
+          "以渐变和细纹塑造体积，辅图用细线，中文标签用黑体与短折线。"
+        ],
+        "adaptive": []
+      },
+      "edge_hierarchy": {
+        "locked": [
+          "主图轮廓清楚，内线更细，框线最浅。"
+        ],
+        "adaptive": []
+      },
+      "finish_control": {
+        "locked": [
+          "主图保留表面起伏，辅图概括为可见外轮廓和少量内线。"
+        ],
+        "adaptive": []
+      },
+      "information_density": {
+        "locked": [
+          "细节集中在识别区域，文字和引线末端留空。"
+        ],
+        "adaptive": []
+      },
+      "material_system": {
+        "locked": [
+          "平缓亮度变化表现哑面，硬边用窄亮带。"
+        ],
+        "adaptive": []
+      },
+      "subject_system": {
+        "locked": [
+          "完整呈现主体轮廓，局部图与主视图属于同一对象。"
+        ],
+        "adaptive": []
+      },
+      "anchor_system": {
+        "locked": [
+          "先读完整轮廓，再找着色处，最后读引线和说明。"
+        ],
+        "adaptive": []
+      },
+      "tension_system": {
+        "locked": [
+          "用大与小、体积与线条、低彩与局部色构成对照。"
+        ],
+        "adaptive": []
+      }
+    },
+    "negative_prompt": [
+      "不画推测的内部结构和尺寸网",
+      "不套用参考图物件、英文或铭文",
+      "避免霓虹、重阴影、透视拉伸与文字压图"
+    ]
+  },
+  "theme": {
+    "subject": "QBU-191 精准型",
+    "scene": "静态外观图版",
+    "action": "枪口朝右。弹匣在握把前方。上方可见瞄准镜，前段下方有两脚架。",
+    "intent": "辨认弹匣和握把的相对位置，分清全长记录与估算。",
+    "text": "两代之间   /   步枪外观图解　侧  视      ·      局  部      ·      斜  视　图版   07   /   07　191 系列　/　精准型　QBU-191　有托布局　弹匣在握把前方　上缘局部　瞄准镜轮廓　弹匣　握把　枪托　估算全长　约 1060–1150 毫米　识别特征　上方可见瞄准镜，前段下方有两脚架。　斜视轮廓　外观示意　/　各图独立缩放，长度以标注为准。　项目 v3 估算　/　枪托位置待核"
+  },
+  "adaptation": [
+    {
+      "rule_id": "group",
+      "case_id": "warm",
+      "target": "弹匣和系列标记",
+      "instruction": "用砖红和方点。握把保持深灰。"
+    }
+  ],
+  "format": {
+    "aspect_ratio": "4:3",
+    "output_type": "single_image"
+  }
+}
