@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>两代之间 · 从 95 式到 191 系列</title>
+<meta name="description" content="中国制式步枪的设计与使用记录。沿双线年表看两代的发展历程，在同一把尺上比较七款步枪。">
+<link rel="icon" href="mark.svg"><link rel="stylesheet" href="style.css">
+<script src="archive.js" defer></script><script src="display.js" defer></script></head>
+<body>
+<header><div class="bar">
+<a class="brand" href="#top"><img src="mark.svg" alt="" width="38" height="32">中国制式步枪</a>
+<nav aria-label="专题导航"><a href="#top" class="active">概览</a><a href="#story">发展历程</a><a href="#models">七型对照</a><a href="#sources">资料来源</a></nav>
+<button class="download" id="save"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 2v13m-5-5 5 5 5-5M3 15v5h18v-5"/></svg>下载图册</button>
+<button id="menu" aria-label="导航菜单" aria-expanded="false"><i></i><i></i></button>
+</div></header>
+<main>
+<section id="top">
+<div class="hero">
+<div class="herohead"><div class="range">1991<span></span>2026</div>
+<h1><img src="title.svg" alt="两代之间"></h1><p>从 95 式到 191 系列</p></div>
+<figure class="mainpic blue"><span aria-hidden="true">95</span><div class="orb"></div><img src="QBZ-95.png" alt="95 式标准型侧视图"><figcaption><strong>QBZ-95</strong><span>95 式标准型</span></figcaption></figure>
+<figure class="mainpic red"><span aria-hidden="true">191</span><div class="orb"></div><img src="QBZ-191.png" alt="191 式标准型侧视示意"><figcaption><strong>QBZ-191</strong><span>191 式标准型</span></figcaption></figure>
+<div class="intro"><p>1997 年，95 式随驻港部队首次公开亮相。<br>二十六年后，一篇新兵授枪报道，<br>将两代步枪写在了一起。</p>
+<a class="more" href="#story" aria-label="阅读发展历程"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6"><path d="m5 9 7 7 7-7"/></svg></a></div>
+</div>
+</section>
+<section id="story" class="paper">
+<div class="heading"><h2>发展历程</h2><div class="tabs" id="view"><button aria-pressed="true">双线年表</button><button aria-pressed="false">使用实例</button><button aria-pressed="false">年份矩阵</button></div></div>
+<div id="era" class="eras"><button aria-pressed="true">1991 – 2013</button><button aria-pressed="false">2014 – 2020</button><button aria-pressed="false">2021 – 2026</button></div>
+<div id="timeline"></div><div id="matrix" hidden></div>
+<p class="note">资料截至 2026 年 6 月。标有“报道、刊发、播出、拍摄”的日期为资料日期。带 * 的两条记录仍待核对原文。</p>
+</section>
+<section id="models" class="paper">
+<div class="heading"><h2>七型对照</h2><div class="tabs" id="mode"><button aria-pressed="true">全长对比</button><button aria-pressed="false">家族分支</button></div></div>
+<div id="scaleView">
+<p class="lead">按现有估算，191 式标准型比 95 式长约 <b class="red">134–204 毫米</b>。即使是短型 QBZ-192，也比 95 式标准型长约 34–104 毫米。</p>
+<div class="legend"><span class="blue">95 系列 · 资料值</span><span class="red">191 系列 · 估算区间</span></div>
+<div id="scale"></div>
+<p class="note">全长从枪尾量到枪口，七幅插图按同一比例绘制。191 系列取估算中点绘图，枪托位置待核。区间不表示枪托伸缩行程。</p>
+</div>
+<div id="branch" hidden></div>
+</section>
+<section id="sources" class="paper">
+<div class="heading"><h2>资料来源</h2><a href="记录与出处.csv" download>下载记录表</a></div>
+<p class="lead">本专题收录 36 条公开记录，其中 11 条涉及具体使用场合。新闻报道能确认当次活动中的型号，无法据此推算全军换装比例或正式退役时间。</p>
+<details open><summary>研制、展示与使用记录 <small>36 条</small></summary>
+<label for="search" class="search"><svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" fill="none"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input id="search" type="search" placeholder="搜索年份、型号、单位或来源编号"><span id="count" role="status"></span></label>
+<div id="results"></div></details>
+<details><summary>七款步枪的全长依据</summary><div id="refs"></div></details>
+<details><summary>图像参考与署名</summary><p>本页沿用《两代之间》项目绘制的侧视插图。封面为对向构图，191 式作镜像展示。型号对照保留原图方向和统一比例。</p><a href="图像署名.txt" target="_blank" rel="noopener">查看原图、作者与许可记录</a></details>
+</section>
+</main>
+<footer><div class="bar"><strong>两代之间</strong><span>中国制式步枪　1991 — 2026</span><a href="#top">返回顶部</a></div></footer>
+<dialog id="popup" aria-labelledby="popTitle"><div class="inside"><button id="close" aria-label="关闭">×</button><div id="popContent"></div></div></dialog>
+</body></html>
