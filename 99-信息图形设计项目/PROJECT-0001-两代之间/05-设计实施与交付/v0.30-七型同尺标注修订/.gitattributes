@@ -1,0 +1,6 @@
+*.html -text -diff whitespace=cr-at-eol
+*.csv -text whitespace=cr-at-eol
+*.txt -text whitespace=cr-at-eol
+*.png binary
+*.pdf binary
+*.zip binary

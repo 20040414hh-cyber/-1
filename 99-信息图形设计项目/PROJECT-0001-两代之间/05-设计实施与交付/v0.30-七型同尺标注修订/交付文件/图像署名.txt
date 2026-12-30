@@ -1,0 +1,30 @@
+﻿《两代之间》七型同尺版_标注修订　/　外观插图参考与署名
+本版使用项目自绘的七款正侧视图，页首和全长图复用两款标准型，双轴中段未使用插图。以下为参考原件的许可记录。
+下列许可指所参考的照片及模型封面，非对本项目新增内容的授权声明。公开使用前请保留出处并核实许可。模型设计未获原作者或制造方背书。
+https://creativecommons.org/licenses/by-sa/4.0/
+https://creativecommons.org/licenses/by/4.0/
+
+QBZ-95　IMG-01　QBZ95_automatic_rifle_20170902.jpg　Tyg728　CC BY-SA 4.0　https://commons.wikimedia.org/wiki/File:QBZ95_automatic_rifle_20170902.jpg
+《QBZ-95 (Low-Poly)》 · @GoldbergR / Sketchfab · https://sketchfab.com/3d-models/qbz-95-low-poly-64897225cfcd4d58955abae594b2919c · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/deed.zh-hans
+提把下保留长开口，弧形弹匣位于握把后方。侧面起伏按展照概括。
+
+QBZ-95-1　IMG-02　QBZ-95-1_automatic_rifle_20220203.jpg　Tyg728　CC BY-SA 4.0　https://commons.wikimedia.org/wiki/File:QBZ-95-1_automatic_rifle_20220203.jpg
+保留高提把与后置弹匣，前下方轮廓改为小护圈。背面按示意处理。
+
+QBZ-95B　IMG-03　QBZ95B_short_assault_rifles_20170902.jpg　Tyg728　CC BY-SA 4.0　https://commons.wikimedia.org/wiki/File:QBZ95B_short_assault_rifles_20170902.jpg
+前部缩短，提把前缘与较粗的前端轮廓相接。展照为斜视，前部比例待复核。
+
+QBZ-95B-1　IMG-04　95B-1_short_assault_rifle_20220203.jpg　Tyg728　CC BY-SA 4.0　https://commons.wikimedia.org/wiki/File:95B-1_short_assault_rifle_20220203.jpg
+沿用展品文件题名，采用小护圈与短前部。完整型号名和侧面细节仍待展签复核。
+
+QBZ-191　IMG-07　QBZ191zhuhai.jpg　Dan3031949　CC BY-SA 4.0　https://commons.wikimedia.org/wiki/File:QBZ191zhuhai.jpg
+《QBZ-191 (Low-Poly)》 · @GoldbergR / Sketchfab · https://sketchfab.com/3d-models/qbz-191-low-poly-ecea4d9c90a345c0b2c50a7850f65ffc · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/deed.zh-hans
+低平上缘、三角开口和前置弹匣。展照前端截断，整体轮廓结合模型封面判断。
+
+QBZ-192　IMG-08　QBZ-192_extended_stock.jpg　u/Key-Needleworker-702（文件页署名，原帖待核）　CC BY 4.0　https://commons.wikimedia.org/wiki/File:QBZ-192_extended_stock.jpg
+《QBZ192》 · @flyinglist1 / Sketchfab · https://sketchfab.com/3d-models/qbz192-f8cf2f3cb82e482689b848ec5feefd3e · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/deed.zh-hans
+沿用三角开口，前段较短。照片仅用于观察轮廓，原帖授权仍待核。
+
+QBU-191　IMG-09　QBU191_20250921.jpg　颐园居　CC BY-SA 4.0　https://commons.wikimedia.org/wiki/File:QBU191_20250921.jpg
+《QBU191》 · @flyinglist1 / Sketchfab · https://sketchfab.com/3d-models/qbu191-7b25638809db493eb65a88145d3b94cc · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/deed.zh-hans
+按展照表现长前部、瞄具和展开的支架。照片与模型封面的枪托有差异，此处选展照样式。
