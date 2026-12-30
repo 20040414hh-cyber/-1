@@ -1,0 +1,8 @@
+﻿型号,类型,全长（毫米）,来源属性,侧视示意取值（毫米）,数据出处
+QBZ-95,标准型,746,论文表 1,746,https://jf2.hep.com.cn/e630f22f2c5149838355b4134f143501.pdf#page=4
+QBZ-95-1,改进型,743,展览资料,743,https://www.thepaper.cn/newsDetail_forward_24903163
+QBZ-95B,短型,609,文献数据,609,https://www.mnd.gov.tw/File/15181#page=3
+QBZ-95B-1,改进短型,609,展览资料,609,https://www.thepaper.cn/newsDetail_forward_24903163
+QBZ-191,标准型,约 880–950,v3 估算,915,用户 v3 JSON · length_mm
+QBZ-192,短型,约 780–850,v3 估算,815,用户 v3 JSON · length_mm
+QBU-191,精准型,约 1060–1150,v3 估算,1105,用户 v3 JSON · length_mm
